@@ -1,0 +1,1 @@
+{"dependencies":{"@google/generative-ai":"^0.21.0","cors":"^2.8.5","dotenv":"^16.4.5","express":"^4.18.2"},"description":"DOMINUS website assistant — Node/Express backend with live Gemini AI (same pattern as the Aura backend)","engines":{"node":">=18"},"main":"server.js","name":"dominus-web-assistant","scripts":{"dev":"node server.js","start":"node server.js"},"version":"1.0.0"}

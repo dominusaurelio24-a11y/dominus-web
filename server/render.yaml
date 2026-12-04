@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: dominus-web-assistant
+    runtime: node
+    region: oregon
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false          # Set manually in Render dashboard — never committed
+      - key: PORT
+        value: "3000"
