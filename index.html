@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="DOMINUS — AI receptionist Aura, AI website assistant, new websites, website restoration and trust pages for small businesses in Miami. Bilingual EN/ES, 24/7." />
+<link rel="icon" href="data:," />
+<title>DOMINUS — Never miss a customer again | AI receptionist & websites for small businesses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Noto+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#070A1A; --bg2:#0B1030; --panel:#11173C; --card:#1B2452; --card2:#232E66;
+  --border:#33407A; --border-soft:#26315F;
+  --gold:#E8B84B; --gold-soft:#F5D07A; --gold-dim:#4A3808;
+  --green:#7EE0A3; --green-ink:#12351B; --red:#FF5A5A;
+  --ink:#EEF1FF; --ink-soft:#C6CDEF; --muted:#8E9AC4; --faint:#5E6BA8;
+  --bubble-in:#E9EDF8; --bubble-in-ink:#141A33; --bubble-out:#CDEFC0;
+  --radius:20px; --radius-lg:28px;
+  --shadow:0 24px 60px rgba(0,0,0,.45);
+  --font-display:"Montserrat",system-ui,sans-serif;
+  --font-body:"Noto Sans",system-ui,-apple-system,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--gold-soft)}
+button,[role="button"],select,summary,input,textarea{min-height:2.75rem}
+::selection{background:var(--gold);color:#1A1405}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--font-display);line-height:1.08;margin:0}
+.kicker{font-family:var(--font-mono);font-size:.82rem;font-weight:700;color:var(--green);letter-spacing:.02em;margin:0 0 14px}
+.kicker .gold{color:var(--gold)}
+section{padding:84px 0}
+.sec-head{max-width:760px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:900;letter-spacing:-.01em}
+.sec-head p{color:var(--ink-soft);font-size:1.08rem;margin:14px 0 0}
+.gold{color:var(--gold)} .red{color:var(--red)} .green{color:var(--green)}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(7,10,26,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--border-soft)}
+.nav{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo img{width:44px;height:44px;object-fit:cover;object-position:top;border-radius:12px;border:2px solid var(--border);image-rendering:pixelated}
+.logo .word{font-family:var(--font-display);font-weight:900;font-size:1.3rem;letter-spacing:.06em}
+.logo .word span{color:var(--gold)}
+.logo small{display:block;font-family:var(--font-mono);font-size:.6rem;color:var(--muted);letter-spacing:.08em;font-weight:500}
+.nav-links{display:flex;gap:4px;margin-left:auto}
+.nav-links a{color:var(--ink-soft);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.nav-links a:hover{color:var(--ink);background:var(--panel)}
+.lang-toggle{display:flex;background:var(--panel);border:1px solid var(--border);border-radius:999px;padding:3px;margin-left:8px}
+.lang-toggle button{border:0;background:transparent;color:var(--muted);font-family:var(--font-mono);font-weight:700;font-size:.8rem;padding:6px 14px;border-radius:999px;cursor:pointer;min-height:36px}
+.lang-toggle button[aria-pressed="true"]{background:var(--gold);color:#1A1405}
+.nav-cta{margin-left:10px}
+@media(max-width:900px){.nav-links{display:none}}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--font-display);font-weight:800;font-size:.98rem;text-decoration:none;border-radius:14px;padding:14px 26px;min-height:52px;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn-gold{background:var(--gold);color:#1A1405;box-shadow:0 10px 30px rgba(232,184,75,.25)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(232,184,75,.35)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-soft)}
+.btn-sm{padding:10px 18px;min-height:44px;font-size:.88rem;border-radius:11px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:64px 0 90px;background:radial-gradient(900px 480px at 50% -120px,#182152 0%,transparent 65%),var(--bg);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4rem);font-weight:900;letter-spacing:-.015em}
+.hero .sub{color:var(--ink-soft);font-size:1.16rem;margin:22px 0 0;max-width:34rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.hero-points span{display:inline-flex;align-items:center;gap:7px;background:var(--panel);border:1px solid var(--border-soft);border-radius:999px;padding:7px 14px;font-size:.86rem;font-weight:600;color:var(--ink-soft)}
+.hero-points b{color:var(--green);font-weight:700}
+.hero-visual{position:relative}
+.nova-stage{position:relative;background:linear-gradient(180deg,#131B47,#0B1030);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px 22px 0;overflow:hidden;box-shadow:var(--shadow)}
+.nova-stage::after{content:"";position:absolute;inset:auto -20% -55% -20%;height:70%;background:radial-gradient(closest-side,rgba(232,184,75,.28),transparent);pointer-events:none}
+.nova-stage img{width:min(300px,72%);margin:0 auto;image-rendering:pixelated;animation:floaty 5s ease-in-out infinite;position:relative;z-index:1}
+@keyframes floaty{0%,100%{transform:translateY(0) translateZ(34px) rotate(-1deg)}50%{transform:translateY(-10px) translateZ(34px) rotate(1.2deg)}}
+.nova-tag{position:absolute;top:16px;left:16px;z-index:2;background:rgba(7,10,26,.8);border:1px solid var(--border);border-radius:999px;padding:6px 13px;font-family:var(--font-mono);font-size:.72rem;font-weight:700;color:var(--gold-soft)}
+.nova-status{position:absolute;top:16px;right:16px;z-index:2;display:inline-flex;align-items:center;gap:7px;background:rgba(7,10,26,.8);border:1px solid var(--border);border-radius:999px;padding:6px 13px;font-size:.72rem;font-weight:700;color:var(--green)}
+.nova-status i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+/* phone chat */
+.phone{position:relative;z-index:3;width:min(330px,92%);margin:-64px auto 0;background:#10163A;border:3px solid var(--border);border-radius:38px;box-shadow:var(--shadow);overflow:hidden}
+.phone-head{display:flex;align-items:center;gap:11px;padding:13px 16px;background:#182152;border-bottom:1px solid var(--border-soft)}
+.phone-head .avatar{width:38px;height:38px;border-radius:50%;background:var(--gold);color:#1A1405;font-family:var(--font-display);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:1rem;flex:none}
+.phone-head b{font-size:.92rem;display:block;line-height:1.2}
+.phone-head small{color:var(--green);font-size:.74rem;font-weight:600}
+.phone-body{padding:16px 14px 18px;display:flex;flex-direction:column;gap:9px;min-height:308px}
+.msg{max-width:84%;padding:10px 13px;border-radius:16px;font-size:.86rem;line-height:1.45;opacity:0;transform:translateY(14px) scale(.96);transition:opacity .35s ease,transform .35s ease}
+.msg.show{opacity:1;transform:none}
+.msg.in{background:var(--bubble-in);color:var(--bubble-in-ink);border-bottom-left-radius:5px;align-self:flex-start}
+.msg.out{background:var(--bubble-out);color:var(--green-ink);border-bottom-right-radius:5px;align-self:flex-end}
+.msg.aura{background:var(--gold);color:#1A1405;border-bottom-left-radius:5px;align-self:flex-start;font-weight:600}
+.msg.sys{align-self:center;background:transparent;color:var(--faint);font-family:var(--font-mono);font-size:.7rem;padding:2px;text-align:center}
+.msg .stamp{display:inline-block;margin-top:6px;background:#1A1405;color:var(--gold);border-radius:7px;padding:2px 8px;font-size:.7rem;font-weight:800;letter-spacing:.04em}
+.typing{align-self:flex-start;background:var(--bubble-in);border-radius:16px;border-bottom-left-radius:5px;padding:12px 15px;display:none;gap:5px}
+.typing.on{display:flex}
+.typing i{width:7px;height:7px;border-radius:50%;background:#7A86B8;animation:blink 1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
+.chat-replay{margin:12px auto 0;display:block;background:transparent;border:1px solid var(--border);color:var(--ink-soft);border-radius:999px;padding:8px 18px;font-family:var(--font-mono);font-size:.76rem;font-weight:700;cursor:pointer;min-height:40px}
+.chat-replay:hover{border-color:var(--gold);color:var(--gold-soft)}
+.chat-note{text-align:center;color:var(--faint);font-family:var(--font-mono);font-size:.72rem;margin-top:10px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:44px}}
+
+/* ---------- marquee ---------- */
+.marquee{border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);background:var(--bg2);overflow:hidden;padding:15px 0}
+.marquee-track{display:flex;gap:52px;width:max-content;animation:scrollx 30s linear infinite;font-family:var(--font-mono);font-size:.85rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.marquee-track span b{color:var(--gold);font-weight:700}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* ---------- services ---------- */
+#services{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
+.svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.svc{background:var(--card);border:1px solid var(--border-soft);border-radius:var(--radius-lg);padding:28px 26px;position:relative;transition:transform .18s ease,border-color .18s ease}
+.svc:hover{transform:translateY(-5px);border-color:var(--gold)}
+.svc .num{font-family:var(--font-mono);font-size:.75rem;font-weight:700;color:var(--faint);letter-spacing:.1em}
+.svc .icon{width:54px;height:54px;border-radius:15px;background:var(--panel);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin:16px 0 18px}
+.svc .icon svg{width:27px;height:27px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:1.28rem;font-weight:800;margin-bottom:10px}
+.svc p{color:var(--ink-soft);font-size:.96rem;margin:0 0 16px}
+.svc ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.svc li{font-size:.92rem;color:var(--ink-soft);padding-left:24px;position:relative}
+.svc li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.svc .tag{position:absolute;top:22px;right:22px;background:var(--gold-dim);color:var(--gold-soft);border:1px solid var(--gold);font-family:var(--font-mono);font-size:.66rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.06em}
+.svc.featured{grid-column:span 6;background:linear-gradient(120deg,var(--card2),var(--card));border-color:var(--border)}
+.svc.featured .cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 34px}
+.svc.half{grid-column:span 3}
+.svc.third{grid-column:span 2}
+@media(max-width:900px){.svc.featured,.svc.half,.svc.third{grid-column:span 6}.svc.featured .cols{grid-template-columns:1fr}}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{background:var(--panel);border:1px solid var(--border-soft);border-radius:var(--radius-lg);padding:26px 24px;position:relative}
+.step .n{font-family:var(--font-display);font-weight:900;font-size:2.1rem;color:transparent;-webkit-text-stroke:1.5px var(--gold);display:block;margin-bottom:12px}
+.step h3{font-size:1.08rem;font-weight:800;margin-bottom:9px}
+.step p{color:var(--ink-soft);font-size:.93rem;margin:0}
+.step .free{position:absolute;top:20px;right:20px;background:var(--green);color:var(--green-ink);font-family:var(--font-mono);font-size:.64rem;font-weight:700;padding:4px 9px;border-radius:999px;letter-spacing:.05em}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* ---------- examples ---------- */
+#examples{background:var(--bg2)}
+.ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ex{background:var(--card);border:1px solid var(--border-soft);border-radius:var(--radius-lg);overflow:hidden;display:flex;flex-direction:column}
+.ex-top{padding:24px 24px 0;display:flex;align-items:flex-start;gap:14px}
+.ex-emoji{font-size:2rem;line-height:1;background:var(--panel);border:1px solid var(--border);width:56px;height:56px;border-radius:15px;display:flex;align-items:center;justify-content:center;flex:none}
+.ex h3{font-size:1.14rem;font-weight:800}
+.ex .label{font-family:var(--font-mono);font-size:.66rem;font-weight:700;color:var(--gold-soft);letter-spacing:.07em}
+.ex-body{padding:16px 24px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.ex-row{font-size:.93rem;color:var(--ink-soft)}
+.ex-row b{display:block;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.07em;margin-bottom:4px}
+.ex-row.pain b{color:var(--red)} .ex-row.win b{color:var(--green)}
+.ex-chat{background:#10163A;border:1px solid var(--border-soft);border-radius:16px;padding:13px;display:flex;flex-direction:column;gap:7px;margin-top:auto}
+.ex-chat .msg{opacity:1;transform:none;font-size:.8rem;max-width:90%}
+@media(max-width:900px){.ex-grid{grid-template-columns:1fr}}
+
+/* ---------- pricing ---------- */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.price{background:var(--card);border:1px solid var(--border-soft);border-radius:var(--radius-lg);padding:30px 27px;display:flex;flex-direction:column;position:relative}
+.price.pop{border-color:var(--gold);background:linear-gradient(160deg,var(--card2),var(--card))}
+.price .tier{font-family:var(--font-mono);font-size:.74rem;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+.price.pop .tier{color:var(--gold-soft)}
+.price .pop-tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1A1405;font-family:var(--font-mono);font-size:.66rem;font-weight:700;padding:5px 13px;border-radius:999px;letter-spacing:.05em;white-space:nowrap}
+.price h3{font-size:1.25rem;font-weight:800;margin:8px 0 4px}
+.price .for{color:var(--muted);font-size:.9rem;margin:0 0 20px}
+.price .amount{font-family:var(--font-display);font-weight:900;font-size:2.5rem;line-height:1}
+.price .amount small{font-size:1rem;color:var(--ink-soft);font-weight:700}
+.price .monthly{color:var(--gold-soft);font-weight:700;font-size:1.02rem;margin-top:7px}
+.price .monthly small{color:var(--muted);font-weight:400;font-size:.82rem}
+.price ul{list-style:none;margin:22px 0 26px;padding:20px 0 0;border-top:1px solid var(--border-soft);display:grid;gap:9px;flex:1}
+.price li{font-size:.92rem;color:var(--ink-soft);padding-left:24px;position:relative}
+.price li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.cleanup{margin-top:18px;background:var(--panel);border:1px dashed var(--border);border-radius:var(--radius-lg);padding:26px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px}
+.cleanup .amt{font-family:var(--font-display);font-weight:900;font-size:1.9rem;white-space:nowrap}
+.cleanup .amt small{font-size:.85rem;color:var(--ink-soft);font-weight:700}
+.cleanup div{flex:1;min-width:240px}
+.cleanup h3{font-size:1.12rem;font-weight:800;margin-bottom:5px}
+.cleanup p{color:var(--ink-soft);font-size:.93rem;margin:0}
+.price-note{color:var(--faint);font-family:var(--font-mono);font-size:.76rem;margin-top:18px;text-align:center}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr}.price.pop{order:-1}}
+
+/* ---------- faq ---------- */
+#faq{background:var(--bg2)}
+.faq-list{max-width:820px;display:grid;gap:12px}
+.faq{background:var(--card);border:1px solid var(--border-soft);border-radius:16px;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:20px 24px;font-family:var(--font-display);font-weight:700;font-size:1.02rem;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.5rem;color:var(--gold);font-weight:400;transition:transform .2s;flex:none}
+.faq[open ] summary::after{transform:rotate(45deg)}
+.faq .a{padding:0 24px 22px;color:var(--ink-soft);font-size:.96rem}
+.faq .a p{margin:0}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start}
+.c-card{background:var(--panel);border:1px solid var(--border-soft);border-radius:var(--radius-lg);padding:26px;display:grid;gap:20px}
+.c-item{display:flex;gap:15px;align-items:flex-start}
+.c-item .ic{width:46px;height:46px;flex:none;border-radius:13px;background:var(--card);border:1px solid var(--border);display:flex;align-items:center;justify-content:center}
+.c-item .ic svg{width:21px;height:21px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.c-item b{display:block;font-size:.8rem;font-family:var(--font-mono);letter-spacing:.07em;color:var(--muted);margin-bottom:3px}
+.c-item a,.c-item span.val{color:var(--ink);font-weight:600;text-decoration:none;font-size:1.02rem;word-break:break-word}
+.c-item a:hover{color:var(--gold-soft)}
+form{background:var(--card);border:1px solid var(--border-soft);border-radius:var(--radius-lg);padding:30px 28px}
+form h3{font-size:1.3rem;font-weight:800;margin-bottom:6px}
+form .hint{color:var(--muted);font-size:.9rem;margin:0 0 22px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f-field{margin-bottom:14px}
+label{display:block;font-weight:700;font-size:.86rem;margin-bottom:7px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;background:#10163A;border:1px solid var(--border);border-radius:12px;color:var(--ink);font-family:var(--font-body);font-size:.97rem;padding:12px 14px;min-height:48px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.form-ok{display:none;margin-top:16px;background:rgba(126,224,163,.12);border:1px solid var(--green);color:var(--green);border-radius:12px;padding:13px 16px;font-size:.92rem;font-weight:600}
+.form-ok.show{display:block}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr}.f-row{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--border-soft);background:#05060F;padding:52px 0 40px}
+.foot-grid{display:flex;flex-wrap:wrap;gap:26px 60px;justify-content:space-between}
+footer .sig{font-family:var(--font-display);font-weight:800;font-size:1.05rem}
+footer p,footer address{color:var(--muted);font-size:.88rem;font-style:normal;margin:8px 0 0;max-width:420px}
+footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top:20px;color:var(--faint);font-family:var(--font-mono);font-size:.72rem;display:flex;flex-wrap:wrap;gap:8px 26px}
+
+/* ---------- 3D depth — light, GPU-only transforms, no libraries ---------- */
+.hero-visual{perspective:1300px}
+.nova-stage,.phone{transform-style:preserve-3d;will-change:transform}
+.nova-stage{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.phone{transform:translateZ(46px) rotateX(var(--rx2,0deg)) rotateY(var(--ry2,0deg))}
+.nova-stage img{transform:translateZ(34px)}
+.nova-tag,.nova-status{transform:translateZ(60px)}
+.hero-visual .nova-stage,.hero-visual .phone{transition:transform .35s ease-out}
+.svc,.price,.ex,.step{transform-style:preserve-3d}
+.price,.ex,.step{transition:transform .25s ease-out,border-color .25s ease-out}
+.svc .icon,.price .amount,.ex .ex-emoji{transform:translateZ(26px)}
+.ex-top{transform-style:preserve-3d}
+
+/* ---------- NOVA chat widget ---------- */
+.chatfab{position:fixed;right:18px;bottom:18px;z-index:90}
+#chat-toggle{width:62px;height:62px;border-radius:50%;border:2px solid var(--gold);background:#10163A;padding:0;cursor:pointer;box-shadow:0 12px 32px rgba(0,0,0,.5);position:relative}
+#chat-toggle img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:top;image-rendering:pixelated}
+.chatfab-dot{position:absolute;top:2px;right:2px;width:13px;height:13px;border-radius:50%;background:var(--green);border:2px solid #10163A;animation:pulse 1.6s ease-in-out infinite}
+.chatpanel{position:absolute;right:0;bottom:74px;width:min(380px,calc(100vw - 36px));height:min(560px,calc(100vh - 140px));background:#10163A;border:1px solid var(--border);border-radius:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;transform-origin:bottom right;transition:opacity .22s ease,transform .22s ease}
+.chatpanel[hidden]{display:none}
+.chatpanel.closing{opacity:0;transform:translateY(14px) scale(.97)}
+.chatpanel-head{display:flex;align-items:center;gap:11px;padding:13px 15px;background:#182152;border-bottom:1px solid var(--border-soft)}
+.chatpanel-head img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--gold);image-rendering:pixelated;flex:none}
+.chatpanel-head b{font-size:.92rem;display:block;line-height:1.25}
+.chatpanel-head small{color:var(--green);font-size:.72rem;font-weight:600;display:block;line-height:1.3}
+.chatpanel-head small.quick{color:var(--gold-soft)}
+#chat-close{margin-left:auto;background:transparent;border:0;color:var(--muted);font-size:1.6rem;line-height:1;cursor:pointer;min-width:44px;min-height:44px}
+.chatpanel-body{flex:1;overflow-y:auto;padding:15px 13px;display:flex;flex-direction:column;gap:9px}
+.chatpanel-body .msg{max-width:88%}
+.chat-chips{display:flex;flex-wrap:wrap;gap:7px;padding:0 13px 10px}
+.chat-chips button{background:var(--panel);border:1px solid var(--border);color:var(--ink-soft);border-radius:999px;padding:7px 13px;font-size:.8rem;font-weight:600;cursor:pointer;min-height:36px}
+.chat-chips button:hover{border-color:var(--gold);color:var(--gold-soft)}
+.chat-input{display:flex;gap:8px;padding:11px 12px;border-top:1px solid var(--border-soft);background:#0B1030}
+.chat-input input{flex:1;min-height:46px}
+.chat-input button{width:48px;min-height:46px;border-radius:12px;border:0;background:var(--gold);color:#1A1405;font-size:1.15rem;cursor:pointer;flex:none}
+@media(max-width:560px){.chatfab{right:12px;bottom:12px}}
+
+/* reveal — content is visible by default; the rise animation only plays when JS marks it in view */
+.reveal.in{animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal.in{animation:none}
+  .nova-stage img,.nova-status i,.marquee-track{animation:none}
+  .msg{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="DOMINUS">
+      <img src="assets/nova.webp" alt="NOVA, the DOMINUS pixel-art robot" />
+      <span><span class="word">DOMI<span>NUS</span></span><small data-en="COMMERCIAL TEAM" data-es="EQUIPO COMERCIAL">COMMERCIAL TEAM</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#services" data-en="Services" data-es="Servicios">Services</a>
+      <a href="#how" data-en="How it works" data-es="Cómo funciona">How it works</a>
+      <a href="#examples" data-en="Examples" data-es="Ejemplos">Examples</a>
+      <a href="#pricing" data-en="Pricing" data-es="Precios">Pricing</a>
+      <a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+      <button type="button" id="btn-en" aria-pressed="true">EN</button>
+      <button type="button" id="btn-es" aria-pressed="false">ES</button>
+    </div>
+    <a class="btn btn-gold btn-sm nav-cta" href="#contact" data-en="Free analysis" data-es="Análisis gratis">Free analysis</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">&gt; dominus · <span data-en="customer attention" data-es="atención al cliente">customer attention</span> · <span class="gold">24/7</span></p>
+      <h1><span data-en="Your customers write. " data-es="Tus clientes escriben. ">Your customers write. </span><span class="red" data-en="Nobody answers." data-es="Nadie contesta.">Nobody answers.</span><br /><span data-en="We fix " data-es="Nosotros lo arreglamos ">We fix </span><span class="gold" data-en="that." data-es="hoy.">that.</span></h1>
+      <p class="sub" data-en="DOMINUS gives your business an AI receptionist that answers in seconds, a website that actually sells, and follow-up that never forgets — in English and Spanish, around the clock." data-es="DOMINUS le da a tu negocio una recepcionista con IA que responde en segundos, una página web que sí vende y un seguimiento que nunca olvida — en inglés y español, las 24 horas.">DOMINUS gives your business an AI receptionist that answers in seconds, a website that actually sells, and follow-up that never forgets — in English and Spanish, around the clock.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#contact" data-en="Get my free analysis →" data-es="Quiero mi análisis gratis →">Get my free analysis →</a>
+        <a class="btn btn-ghost" href="#services" data-en="See the services" data-es="Ver los servicios">See the services</a>
+      </div>
+      <div class="hero-points">
+        <span><b>✓</b> <span data-en="Replies in seconds, 24/7" data-es="Responde en segundos, 24/7">Replies in seconds, 24/7</span></span>
+        <span><b>✓</b> <span data-en="Bilingual EN / ES" data-es="Bilingüe EN / ES">Bilingual EN / ES</span></span>
+        <span><b>✓</b> <span data-en="Analysis first — demo only if you want it" data-es="Análisis primero — demo solo si la quieres">Analysis first — demo only if you want it</span></span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="nova-stage">
+        <span class="nova-tag">NOVA · DOMINUS</span>
+        <span class="nova-status"><i></i><span data-en="ONLINE" data-es="EN LÍNEA">ONLINE</span></span>
+        <img src="assets/nova.webp" alt="NOVA, the DOMINUS pixel-art robot mascot in navy blue and gold, waving hello" />
+      </div>
+      <div class="phone" aria-label="Chat demo">
+        <div class="phone-head">
+          <span class="avatar">A</span>
+          <span><b>AURA · DOMINUS</b><small data-en="online — replies instantly" data-es="en línea — responde al instante">online — replies instantly</small></span>
+        </div>
+        <div class="phone-body" id="chat-body">
+          <div class="typing" id="typing"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <button class="chat-replay" type="button" id="replay" data-en="↻ REPLAY DEMO" data-es="↻ REPETIR DEMO">↻ REPLAY DEMO</button>
+      <p class="chat-note" data-en="// illustrative conversation — Aura adapts to your business" data-es="// conversación ilustrativa — Aura se adapta a tu negocio">// illustrative conversation — Aura adapts to your business</p>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">&gt; dominus · <span class="gold" data-en="services" data-es="servicios">services</span></p>
+      <h2 data-en="Five services. Each one does its own job." data-es="Cinco servicios. Cada uno hace su propio trabajo.">Five services. Each one does its own job.</h2>
+      <p data-en="No bundles you don't need, no mixing everything into one black box. Pick the problem you have — we solve exactly that." data-es="Sin paquetes que no necesitas y sin mezclar todo en una caja negra. Eliges el problema que tienes — resolvemos exactamente eso.">No bundles you don't need, no mixing everything into one black box. Pick the problem you have — we solve exactly that.</p>
+    </div>
+    <div class="svc-grid">
+
+      <article class="svc featured reveal">
+        <span class="num">SERVICE 01</span>
+        <span class="tag" data-en="MOST REQUESTED" data-es="EL MÁS PEDIDO">MOST REQUESTED</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
+        <h3>AURA — <span data-en="AI digital receptionist" data-es="Recepcionista digital con IA">AI digital receptionist</span></h3>
+        <p data-en="Aura answers your customers the second they write — on WhatsApp and your usual channels — so no message waits while you're busy working. It sounds natural, learns your business, and never sleeps." data-es="Aura atiende a tus clientes en el segundo en que escriben — por WhatsApp y tus canales habituales — para que ningún mensaje espere mientras tú trabajas. Suena natural, aprende tu negocio y nunca duerme.">Aura answers your customers the second they write — on WhatsApp and your usual channels — so no message waits while you're busy working. It sounds natural, learns your business, and never sleeps.</p>
+        <ul class="cols">
+          <li data-en="Instant replies, 24 hours a day, 7 days a week" data-es="Respuestas al instante, 24 horas, 7 días a la semana">Instant replies, 24 hours a day, 7 days a week</li>
+          <li data-en="Books appointments and takes reservations for you" data-es="Agenda citas y toma reservas por ti">Books appointments and takes reservations for you</li>
+          <li data-en="Follows up with people who asked and went quiet" data-es="Hace seguimiento a quien preguntó y no volvió">Follows up with people who asked and went quiet</li>
+          <li data-en="Sends a reminder the day before, when it applies" data-es="Envía un recordatorio un día antes, cuando aplica">Sends a reminder the day before, when it applies</li>
+          <li data-en="Adapts to your services, products, prices and tone" data-es="Se adapta a tus servicios, productos, precios y estilo">Adapts to your services, products, prices and tone</li>
+          <li data-en="Understands misspelled and rushed messages" data-es="Entiende mensajes mal escritos o con afán">Understands misspelled and rushed messages</li>
+          <li data-en="Answers naturally, in English and Spanish" data-es="Responde natural, en inglés y español">Answers naturally, in English and Spanish</li>
+          <li data-en="You see every conversation — nothing happens behind your back" data-es="Ves cada conversación — nada pasa a tus espaldas">You see every conversation — nothing happens behind your back</li>
+        </ul>
+      </article>
+
+      <article class="svc half reveal">
+        <span class="num">SERVICE 02</span>
+        <span class="tag">PREMIUM</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M7 21h10"/></svg></div>
+        <h3 data-en="AI assistant on your website" data-es="Asistente IA en tu página web">AI assistant on your website</h3>
+        <p data-en="A smart assistant that lives on your own website and answers visitors right there — your services, your prices, your schedule — and guides them to book or buy instead of leaving. A separate, premium service, independent from Aura." data-es="Un asistente inteligente que vive en tu propia página web y atiende a los visitantes ahí mismo — tus servicios, tus precios, tus horarios — y los guía a reservar o comprar en vez de irse. Es un servicio premium separado, independiente de Aura.">A smart assistant that lives on your own website and answers visitors right there — your services, your prices, your schedule — and guides them to book or buy instead of leaving. A separate, premium service, independent from Aura.</p>
+        <ul>
+          <li data-en="Greets and helps every visitor, day and night" data-es="Saluda y ayuda a cada visitante, día y noche">Greets and helps every visitor, day and night</li>
+          <li data-en="Trained only on your business information" data-es="Entrenado solo con la información de tu negocio">Trained only on your business information</li>
+          <li data-en="Turns visits into bookings, orders and leads" data-es="Convierte visitas en reservas, pedidos y contactos">Turns visits into bookings, orders and leads</li>
+        </ul>
+      </article>
+
+      <article class="svc half reveal">
+        <span class="num">SERVICE 03</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></div>
+        <h3 data-en="A website for businesses that don't have one" data-es="Página web para negocios que no tienen">A website for businesses that don't have one</h3>
+        <p data-en="If your business only exists on Instagram or word of mouth, customers who search Google can't find you. We build you a fast, modern website that shows your services, prices and location — and makes calling or booking one tap away." data-es="Si tu negocio solo existe en Instagram o de boca en boca, los clientes que buscan en Google no te encuentran. Te construimos una web rápida y moderna que muestra tus servicios, precios y ubicación — y deja la llamada o la reserva a un toque.">If your business only exists on Instagram or word of mouth, customers who search Google can't find you. We build you a fast, modern website that shows your services, prices and location — and makes calling or booking one tap away.</p>
+        <ul>
+          <li data-en="Designed for phones first — that's where customers look" data-es="Diseñada primero para el celular — ahí miran los clientes">Designed for phones first — that's where customers look</li>
+          <li data-en="Your services, prices, hours and map, clearly shown" data-es="Tus servicios, precios, horarios y mapa, bien claros">Your services, prices, hours and map, clearly shown</li>
+          <li data-en="Ready to connect with Aura and the web assistant" data-es="Lista para conectar con Aura y el asistente web">Ready to connect with Aura and the web assistant</li>
+        </ul>
+      </article>
+
+      <article class="svc half reveal">
+        <span class="num">SERVICE 04</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.3M21 4v5h-5"/></svg></div>
+        <h3 data-en="Website restoration &amp; upgrades" data-es="Restauración y mejora de webs viejas">Website restoration &amp; upgrades</h3>
+        <p data-en="An old, slow or broken website costs you trust — and customers. We audit what's publicly visible, clean it up, modernize the design, fix what's broken and make it fast and secure, without losing what already works." data-es="Una web vieja, lenta o rota te cuesta confianza — y clientes. Auditamos lo que es visible públicamente, la limpiamos, modernizamos el diseño, arreglamos lo que falla y la dejamos rápida y segura, sin perder lo que ya funciona.">An old, slow or broken website costs you trust — and customers. We audit what's publicly visible, clean it up, modernize the design, fix what's broken and make it fast and secure, without losing what already works.</p>
+        <ul>
+          <li data-en="Technical audit of your public site first" data-es="Primero, auditoría técnica de tu sitio público">Technical audit of your public site first</li>
+          <li data-en="Modern design that fits on every phone" data-es="Diseño moderno que cabe en cualquier celular">Modern design that fits on every phone</li>
+          <li data-en="Speed, security (SSL) and broken parts fixed" data-es="Velocidad, seguridad (SSL) y fallos corregidos">Speed, security (SSL) and broken parts fixed</li>
+        </ul>
+      </article>
+
+      <article class="svc half reveal">
+        <span class="num">SERVICE 05</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3 data-en="Legal pages &amp; trust details" data-es="Páginas legales y detalles de confianza">Legal pages &amp; trust details</h3>
+        <p data-en="The details serious customers check before they pay: privacy policy, terms, cookie notice and a secure connection (SSL). We add the pages your website is missing so your business looks complete and trustworthy." data-es="Los detalles que un cliente serio revisa antes de pagar: política de privacidad, términos, aviso de cookies y conexión segura (SSL). Añadimos las páginas que le faltan a tu web para que tu negocio se vea completo y confiable.">The details serious customers check before they pay: privacy policy, terms, cookie notice and a secure connection (SSL). We add the pages your website is missing so your business looks complete and trustworthy.</p>
+        <ul>
+          <li data-en="Privacy policy and terms pages" data-es="Páginas de privacidad y términos">Privacy policy and terms pages</li>
+          <li data-en="Cookie notice and SSL setup" data-es="Aviso de cookies y configuración SSL">Cookie notice and SSL setup</li>
+          <li data-en="Real contact details visible — like ours, below" data-es="Datos de contacto reales y visibles — como los nuestros, abajo">Real contact details visible — like ours, below</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">&gt; dominus · <span class="gold" data-en="how it works" data-es="cómo funciona">how it works</span></p>
+      <h2 data-en="Analysis first. Demo only if you ask for it." data-es="Análisis primero. Demo solo si la pides.">Analysis first. Demo only if you ask for it.</h2>
+      <p data-en="We don't build generic demos or pressure anyone. We look at your real business first — then you decide." data-es="No hacemos demos genéricas ni presionamos a nadie. Primero miramos tu negocio real — y luego tú decides.">We don't build generic demos or pressure anyone. We look at your real business first — then you decide.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="n">01</span><span class="free" data-en="FREE" data-es="GRATIS">FREE</span>
+        <h3 data-en="We analyze your business" data-es="Analizamos tu negocio">We analyze your business</h3>
+        <p data-en="We review your public presence — website, listings, how customers reach you — and find the real, verifiable points where you're losing people." data-es="Revisamos tu presencia pública — web, fichas, cómo te contactan los clientes — y encontramos los puntos reales y verificables donde estás perdiendo gente.">We review your public presence — website, listings, how customers reach you — and find the real, verifiable points where you're losing people.</p></div>
+      <div class="step reveal"><span class="n">02</span>
+        <h3 data-en="You get a clear proposal" data-es="Recibes una propuesta clara">You get a clear proposal</h3>
+        <p data-en="What we found, what we'd fix, exact price and timeline — in writing, in English or Spanish. No surprises later." data-es="Lo que encontramos, lo que arreglaríamos, precio exacto y tiempos — por escrito, en inglés o español. Sin sorpresas después.">What we found, what we'd fix, exact price and timeline — in writing, in English or Spanish. No surprises later.</p></div>
+      <div class="step reveal"><span class="n">03</span>
+        <h3 data-en="Demo — only if you're interested" data-es="Demo — solo si te interesa">Demo — only if you're interested</h3>
+        <p data-en="If the proposal makes sense, we build a demo with your business so you see exactly how it would work before paying anything." data-es="Si la propuesta te convence, construimos una demo con tu negocio para que veas exactamente cómo funcionaría antes de pagar nada.">If the proposal makes sense, we build a demo with your business so you see exactly how it would work before paying anything.</p></div>
+      <div class="step reveal"><span class="n">04</span>
+        <h3 data-en="We build it and stay with you" data-es="Lo construimos y te acompañamos">We build it and stay with you</h3>
+        <p data-en="You approve, we build and launch. Then we keep it running, updated and answering — while you get back to work." data-es="Tú apruebas, nosotros construimos y lanzamos. Después lo mantenemos funcionando, actualizado y respondiendo — mientras tú vuelves a tu trabajo.">You approve, we build and launch. Then we keep it running, updated and answering — while you get back to work.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXAMPLES ================= -->
+<section id="examples">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">&gt; dominus · <span class="gold" data-en="illustrative examples" data-es="ejemplos ilustrativos">illustrative examples</span></p>
+      <h2 data-en="Same problem, three kinds of business" data-es="El mismo problema, tres tipos de negocio">Same problem, three kinds of business</h2>
+      <p data-en="The names are examples — the pain is real. If people can't reach you in the moment they need you, they buy from whoever answers first." data-es="Los nombres son ejemplos — el dolor es real. Si la gente no te contacta en el momento en que te necesita, le compra a quien responda primero.">The names are examples — the pain is real. If people can't reach you in the moment they need you, they buy from whoever answers first.</p>
+    </div>
+    <div class="ex-grid">
+      <article class="ex reveal">
+        <div class="ex-top"><span class="ex-emoji">🦷</span><div><span class="label" data-en="ILLUSTRATIVE EXAMPLE" data-es="EJEMPLO ILUSTRATIVO">ILLUSTRATIVE EXAMPLE</span><h3 data-en="Dental clinic" data-es="Clínica dental">Dental clinic</h3></div></div>
+        <div class="ex-body">
+          <div class="ex-row pain"><b data-en="THE PROBLEM" data-es="EL PROBLEMA">THE PROBLEM</b><span data-en="The phone rings all day while the team is with patients. A patient hangs up — and books at another clinic." data-es="El teléfono suena todo el día mientras el equipo atiende pacientes. Una paciente cuelga — y pide cita en otra clínica.">The phone rings all day while the team is with patients. A patient hangs up — and books at another clinic.</span></div>
+          <div class="ex-chat">
+            <span class="msg in" data-en="Hi! Do you have an opening this week?" data-es="¡Hola! ¿Tienen cita esta semana?">Hi! Do you have an opening this week?</span>
+            <span class="msg aura" data-en="Hi! Yes — Thursday 10:30 or Friday 4:00. Which works for you?" data-es="¡Hola! Sí — jueves 10:30 o viernes 4:00. ¿Cuál te queda mejor?">Hi! Yes — Thursday 10:30 or Friday 4:00. Which works for you?</span>
+          </div>
+          <div class="ex-row win"><b data-en="WITH DOMINUS" data-es="CON DOMINUS">WITH DOMINUS</b><span data-en="Aura answers in seconds, books the appointment and reminds the patient the day before." data-es="Aura responde en segundos, agenda la cita y le recuerda a la paciente un día antes.">Aura answers in seconds, books the appointment and reminds the patient the day before.</span></div>
+        </div>
+      </article>
+      <article class="ex reveal">
+        <div class="ex-top"><span class="ex-emoji">🍽️</span><div><span class="label" data-en="ILLUSTRATIVE EXAMPLE" data-es="EJEMPLO ILUSTRATIVO">ILLUSTRATIVE EXAMPLE</span><h3 data-en="Restaurant" data-es="Restaurante">Restaurant</h3></div></div>
+        <div class="ex-body">
+          <div class="ex-row pain"><b data-en="THE PROBLEM" data-es="EL PROBLEMA">THE PROBLEM</b><span data-en="Orders pile up on WhatsApp during the rush. By the time someone replies, the customer is hungry — and already ordered elsewhere." data-es="Los pedidos se acumulan en WhatsApp en plena hora pico. Cuando alguien responde, el cliente tiene hambre — y ya pidió en otro lugar.">Orders pile up on WhatsApp during the rush. By the time someone replies, the customer is hungry — and already ordered elsewhere.</span></div>
+          <div class="ex-chat">
+            <span class="msg in" data-en="Can I order 2 bandejas for pickup?" data-es="¿Puedo pedir 2 bandejas para recoger?">Can I order 2 bandejas for pickup?</span>
+            <span class="msg aura" data-en="Of course! Ready in 25 minutes. Anything to drink with that?" data-es="¡Claro! Listo en 25 minutos. ¿Algo de tomar con eso?">Of course! Ready in 25 minutes. Anything to drink with that?</span>
+          </div>
+          <div class="ex-row win"><b data-en="WITH DOMINUS" data-es="CON DOMINUS">WITH DOMINUS</b><span data-en="Aura takes the order instantly and confirms it — even at the busiest hour." data-es="Aura toma el pedido al instante y lo confirma — incluso en la hora más ocupada.">Aura takes the order instantly and confirms it — even at the busiest hour.</span></div>
+        </div>
+      </article>
+      <article class="ex reveal">
+        <div class="ex-top"><span class="ex-emoji">🏋️</span><div><span class="label" data-en="ILLUSTRATIVE EXAMPLE" data-es="EJEMPLO ILUSTRATIVO">ILLUSTRATIVE EXAMPLE</span><h3 data-en="Gym" data-es="Gimnasio">Gym</h3></div></div>
+        <div class="ex-body">
+          <div class="ex-row pain"><b data-en="THE PROBLEM" data-es="EL PROBLEMA">THE PROBLEM</b><span data-en="Someone asks the membership price at 9 pm. Nobody follows up — and they join the gym next door." data-es="Alguien pregunta el precio de la mensualidad a las 9 pm. Nadie hace seguimiento — y se inscribe en el gimnasio de al lado.">Someone asks the membership price at 9 pm. Nobody follows up — and they join the gym next door.</span></div>
+          <div class="ex-chat">
+            <span class="msg in" data-en="How much is the monthly plan?" data-es="¿Cuánto cuesta la mensualidad?">How much is the monthly plan?</span>
+            <span class="msg aura" data-en="It's on our plans page — want me to book you a free trial class tomorrow?" data-es="Está en nuestra página de planes — ¿te agendo una clase de prueba gratis mañana?">It's on our plans page — want me to book you a free trial class tomorrow?</span>
+          </div>
+          <div class="ex-row win"><b data-en="WITH DOMINUS" data-es="CON DOMINUS">WITH DOMINUS</b><span data-en="Aura answers at any hour and follows up until the visit is booked." data-es="Aura responde a cualquier hora y hace seguimiento hasta agendar la visita.">Aura answers at any hour and follows up until the visit is booked.</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">&gt; dominus · <span class="gold" data-en="pricing" data-es="precios">pricing</span></p>
+      <h2 data-en="Clear prices. In writing. Before you pay." data-es="Precios claros. Por escrito. Antes de pagar.">Clear prices. In writing. Before you pay.</h2>
+      <p data-en="Three levels, depending on how much of your customer attention you want covered. Your proposal confirms the exact scope after the free analysis." data-es="Tres niveles, según cuánto de tu atención al cliente quieres cubrir. Tu propuesta confirma el alcance exacto después del análisis gratis.">Three levels, depending on how much of your customer attention you want covered. Your proposal confirms the exact scope after the free analysis.</p>
+    </div>
+    <div class="price-grid">
+      <article class="price reveal">
+        <span class="tier">PLAN C</span>
+        <h3 data-en="Essential" data-es="Esencial">Essential</h3>
+        <p class="for" data-en="For businesses starting to answer every message." data-es="Para negocios que empiezan a responder cada mensaje.">For businesses starting to answer every message.</p>
+        <div class="amount">$990<small> USD</small></div>
+        <p class="monthly">+ $65 <small data-en="/ month" data-es="/ mes">/ month</small></p>
+        <ul>
+          <li data-en="Aura answering your main channel, 24/7" data-es="Aura atendiendo tu canal principal, 24/7">Aura answering your main channel, 24/7</li>
+          <li data-en="Trained on your services and prices" data-es="Entrenada con tus servicios y precios">Trained on your services and prices</li>
+          <li data-en="Bilingual replies, EN / ES" data-es="Respuestas bilingües, EN / ES">Bilingual replies, EN / ES</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contact" data-en="Start with the free analysis" data-es="Empezar con el análisis gratis">Start with the free analysis</a>
+      </article>
+      <article class="price pop reveal">
+        <span class="pop-tag" data-en="MOST CHOSEN" data-es="EL MÁS ELEGIDO">MOST CHOSEN</span>
+        <span class="tier">PLAN B</span>
+        <h3 data-en="Complete" data-es="Completo">Complete</h3>
+        <p class="for" data-en="Attention + bookings, so nothing falls through." data-es="Atención + reservas, para que nada se escape.">Attention + bookings, so nothing falls through.</p>
+        <div class="amount">$1,090<small> USD</small></div>
+        <p class="monthly">+ $75 <small data-en="/ month" data-es="/ mes">/ month</small></p>
+        <ul>
+          <li data-en="Everything in Plan C" data-es="Todo lo del Plan C">Everything in Plan C</li>
+          <li data-en="Appointment booking and reservations" data-es="Agenda de citas y reservas">Appointment booking and reservations</li>
+          <li data-en="Follow-up with quiet leads" data-es="Seguimiento a interesados que no volvieron">Follow-up with quiet leads</li>
+          <li data-en="Day-before reminders, when they apply" data-es="Recordatorios un día antes, cuando aplican">Day-before reminders, when they apply</li>
+        </ul>
+        <a class="btn btn-gold" href="#contact" data-en="Start with the free analysis" data-es="Empezar con el análisis gratis">Start with the free analysis</a>
+      </article>
+      <article class="price reveal">
+        <span class="tier">PLAN A</span>
+        <h3 data-en="Premium" data-es="Premium">Premium</h3>
+        <p class="for" data-en="Full coverage: attention, bookings and your website." data-es="Cobertura total: atención, reservas y tu página web.">Full coverage: attention, bookings and your website.</p>
+        <div class="amount">$1,190<small> USD</small></div>
+        <p class="monthly">+ $90 <small data-en="/ month" data-es="/ mes">/ month</small></p>
+        <ul>
+          <li data-en="Everything in Plan B" data-es="Todo lo del Plan B">Everything in Plan B</li>
+          <li data-en="AI assistant on your website included" data-es="Asistente IA en tu página web incluido">AI assistant on your website included</li>
+          <li data-en="Priority support and updates" data-es="Soporte y actualizaciones prioritarias">Priority support and updates</li>
+        </ul>
+        <a class="btn btn-ghost" href="#contact" data-en="Start with the free analysis" data-es="Empezar con el análisis gratis">Start with the free analysis</a>
+      </article>
+    </div>
+
+    <div class="cleanup reveal">
+      <span class="amt">$890<small> USD · </small><small data-en="one-time" data-es="pago único">one-time</small></span>
+      <div>
+        <h3 data-en="Website cleanup &amp; restoration — one-time project" data-es="Limpieza y restauración de web — proyecto único">Website cleanup &amp; restoration — one-time project</h3>
+        <p data-en="Already have a website that's old, broken or unfinished? We audit it, clean it and bring it up to standard as a single fixed-price project. New websites and legal-page packages are quoted in your proposal after the analysis." data-es="¿Ya tienes una web vieja, rota o sin terminar? La auditamos, la limpiamos y la dejamos a punto como un proyecto único de precio fijo. Las webs nuevas y los paquetes de páginas legales se cotizan en tu propuesta tras el análisis.">Already have a website that's old, broken or unfinished? We audit it, clean it and bring it up to standard as a single fixed-price project. New websites and legal-page packages are quoted in your proposal after the analysis.</p>
+      </div>
+      <a class="btn btn-gold btn-sm" href="#contact" data-en="Ask about my website" data-es="Preguntar por mi web">Ask about my website</a>
+    </div>
+    <p class="price-note" data-en="// final scope and price are confirmed in your written proposal — the price we quote is the price you pay" data-es="// el alcance y el precio finales se confirman en tu propuesta escrita — el precio que cotizamos es el que pagas">// final scope and price are confirmed in your written proposal — the price we quote is the price you pay</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">&gt; dominus · <span class="gold">faq</span></p>
+      <h2 data-en="Questions every owner asks us" data-es="Preguntas que nos hace todo dueño">Questions every owner asks us</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq reveal"><summary data-en="Do I need a website to use Aura?" data-es="¿Necesito una página web para usar Aura?">Do I need a website to use Aura?</summary><div class="a"><p data-en="No. Aura works on your messaging channels even if you have no website at all. And if you want one, building websites for businesses that don't have one is literally one of our services." data-es="No. Aura funciona en tus canales de mensajería aunque no tengas ninguna web. Y si quieres una, crear webs para negocios que no tienen es literalmente uno de nuestros servicios.">No. Aura works on your messaging channels even if you have no website at all. And if you want one, building websites for businesses that don't have one is literally one of our services.</p></div></details>
+      <details class="faq reveal"><summary data-en="Will Aura sound like a robot?" data-es="¿Aura va a sonar como un robot?">Will Aura sound like a robot?</summary><div class="a"><p data-en="No — Aura is trained on your business: your services, prices and the way you talk to customers. It answers naturally, understands typos and rushed messages, and you can read every conversation it has." data-es="No — Aura se entrena con tu negocio: tus servicios, precios y tu forma de hablar con los clientes. Responde natural, entiende errores de escritura y mensajes con afán, y puedes leer cada conversación que tiene.">No — Aura is trained on your business: your services, prices and the way you talk to customers. It answers naturally, understands typos and rushed messages, and you can read every conversation it has.</p></div></details>
+      <details class="faq reveal"><summary data-en="What if a customer needs a real person?" data-es="¿Y si un cliente necesita a una persona real?">What if a customer needs a real person?</summary><div class="a"><p data-en="Aura handles the everyday questions, bookings and follow-up. Anything sensitive or unusual is passed to you with the full conversation, so you step in with context — not from zero." data-es="Aura se encarga de las preguntas del día a día, las reservas y el seguimiento. Lo sensible o inusual te lo pasa a ti con la conversación completa, para que entres con contexto — no desde cero.">Aura handles the everyday questions, bookings and follow-up. Anything sensitive or unusual is passed to you with the full conversation, so you step in with context — not from zero.</p></div></details>
+      <details class="faq reveal"><summary data-en="How does the free analysis work?" data-es="¿Cómo funciona el análisis gratis?">How does the free analysis work?</summary><div class="a"><p data-en="We review what's publicly visible about your business online — your website if you have one, your listings, how customers can reach you — and send you a short written proposal with what we found and the exact price. Only if you're interested do we build a demo. No pressure, no obligation." data-es="Revisamos lo que es visible públicamente de tu negocio en internet — tu web si tienes una, tus fichas, cómo pueden contactarte los clientes — y te enviamos una propuesta breve por escrito con lo que encontramos y el precio exacto. Solo si te interesa construimos una demo. Sin presión y sin compromiso.">We review what's publicly visible about your business online — your website if you have one, your listings, how customers can reach you — and send you a short written proposal with what we found and the exact price. Only if you're interested do we build a demo. No pressure, no obligation.</p></div></details>
+      <details class="faq reveal"><summary data-en="Do you work in Spanish too?" data-es="¿También trabajan en español?">Do you work in Spanish too?</summary><div class="a"><p data-en="Yes — everything we build is bilingual. Aura answers your customers in English and Spanish, and so do we. This page itself switches with the EN / ES button at the top." data-es="Sí — todo lo que construimos es bilingüe. Aura atiende a tus clientes en inglés y español, y nosotros también. Esta misma página cambia con el botón EN / ES de arriba.">Yes — everything we build is bilingual. Aura answers your customers in English and Spanish, and so do we. This page itself switches with the EN / ES button at the top.</p></div></details>
+      <details class="faq reveal"><summary data-en="What do the monthly payments cover?" data-es="¿Qué cubren los pagos mensuales?">What do the monthly payments cover?</summary><div class="a"><p data-en="Keeping your service running: hosting, maintenance, updates to your business information (new prices, new hours, new services) and support. Your written proposal states exactly what's included in your plan before you agree to anything." data-es="Mantener tu servicio funcionando: alojamiento, mantenimiento, actualizaciones de la información de tu negocio (precios, horarios o servicios nuevos) y soporte. Tu propuesta escrita dice exactamente qué incluye tu plan antes de que aceptes nada.">Keeping your service running: hosting, maintenance, updates to your business information (new prices, new hours, new services) and support. Your written proposal states exactly what's included in your plan before you agree to anything.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">&gt; dominus · <span class="gold" data-en="contact" data-es="contacto">contact</span></p>
+      <h2 data-en="Start with the free analysis" data-es="Empieza con el análisis gratis">Start with the free analysis</h2>
+      <p data-en="Tell us about your business. We reply by email with what we found — and only build a demo if you ask for one." data-es="Cuéntanos de tu negocio. Respondemos por correo con lo que encontramos — y solo construimos una demo si tú la pides.">Tell us about your business. We reply by email with what we found — and only build a demo if you ask for one.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-card reveal">
+        <div class="c-item">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <div><b data-en="EMAIL" data-es="CORREO">EMAIL</b><a href="mailto:dominusaurelio24@gmail.com">dominusaurelio24@gmail.com</a></div>
+        </div>
+        <div class="c-item">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></span>
+          <div><b data-en="PHONE" data-es="TELÉFONO">PHONE</b><a href="tel:+573113489707">+57 311 348 9707</a></div>
+        </div>
+        <div class="c-item">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><b data-en="POSTAL ADDRESS" data-es="DIRECCIÓN POSTAL">POSTAL ADDRESS</b><span class="val">Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040</span></div>
+        </div>
+        <div class="c-item">
+          <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <div><b data-en="HOURS" data-es="HORARIO">HOURS</b><span class="val" data-en="Aura answers 24/7. Our team replies on business days." data-es="Aura responde 24/7. Nuestro equipo responde en días hábiles.">Aura answers 24/7. Our team replies on business days.</span></div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="reveal" novalidate>
+        <h3 data-en="Request your free analysis" data-es="Pide tu análisis gratis">Request your free analysis</h3>
+        <p class="hint" data-en="Fill this in and your email app opens with everything ready to send to us. Nothing is stored on this page." data-es="Llena esto y tu aplicación de correo se abre con todo listo para enviarnos. Nada se guarda en esta página.">Fill this in and your email app opens with everything ready to send to us. Nothing is stored on this page.</p>
+        <div class="f-row">
+          <div class="f-field"><label for="f-name" data-en="Your name *" data-es="Tu nombre *">Your name *</label><input type="text" id="f-name" required autocomplete="name" /></div>
+          <div class="f-field"><label for="f-biz" data-en="Business name *" data-es="Nombre del negocio *">Business name *</label><input type="text" id="f-biz" required autocomplete="organization" /></div>
+        </div>
+        <div class="f-row">
+          <div class="f-field"><label for="f-email" data-en="Your email *" data-es="Tu correo *">Your email *</label><input type="email" id="f-email" required autocomplete="email" /></div>
+          <div class="f-field"><label for="f-phone" data-en="Phone (optional)" data-es="Teléfono (opcional)">Phone (optional)</label><input type="tel" id="f-phone" autocomplete="tel" /></div>
+        </div>
+        <div class="f-field"><label for="f-service" data-en="What do you need?" data-es="¿Qué necesitas?">What do you need?</label>
+          <select id="f-service">
+            <option value="aura" data-en="Aura — AI receptionist" data-es="Aura — recepcionista con IA">Aura — AI receptionist</option>
+            <option value="webai" data-en="AI assistant for my website (premium)" data-es="Asistente IA para mi web (premium)">AI assistant for my website (premium)</option>
+            <option value="newweb" data-en="A new website — I don't have one" data-es="Una web nueva — no tengo ninguna">A new website — I don't have one</option>
+            <option value="restore" data-en="Restore / improve my current website" data-es="Restaurar / mejorar mi web actual">Restore / improve my current website</option>
+            <option value="legal" data-en="Legal pages &amp; trust details" data-es="Páginas legales y confianza">Legal pages &amp; trust details</option>
+            <option value="notsure" data-en="Not sure yet — analyze my business" data-es="Aún no sé — analicen mi negocio">Not sure yet — analyze my business</option>
+          </select>
+        </div>
+        <div class="f-field"><label for="f-msg" data-en="Anything we should know?" data-es="¿Algo que debamos saber?">Anything we should know?</label><textarea id="f-msg"></textarea></div>
+        <button class="btn btn-gold" type="submit" style="width:100%" data-en="Open my email and send →" data-es="Abrir mi correo y enviar →">Open my email and send →</button>
+        <div class="form-ok" id="form-ok" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="sig">DOMINUS — <span data-en="Commercial Team" data-es="Equipo Comercial">Commercial Team</span></p>
+        <p data-en="AI customer attention and websites for small businesses. Bilingual EN / ES. We serve clients in Miami and South Florida — remotely, with real contact details, like a serious business should." data-es="Atención al cliente con IA y páginas web para pequeños negocios. Bilingüe EN / ES. Atendemos clientes en Miami y el sur de la Florida — a distancia, con datos de contacto reales, como debe ser en un negocio serio.">AI customer attention and websites for small businesses. Bilingual EN / ES. We serve clients in Miami and South Florida — remotely, with real contact details, like a serious business should.</p>
+      </div>
+      <div>
+        <p class="sig" data-en="Contact" data-es="Contacto">Contact</p>
+        <address>
+          DOMINUS — <span data-en="Commercial Team" data-es="Equipo Comercial">Commercial Team</span><br />
+          Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040<br />
+          <a href="mailto:dominusaurelio24@gmail.com">dominusaurelio24@gmail.com</a> · <a href="tel:+573113489707">+57 311 348 9707</a>
+        </address>
+      </div>
+    </div>
+    <div class="fine">
+      <span>© 2026 DOMINUS</span>
+      <span data-en="To stop receiving our emails, reply with STOP." data-es="Para dejar de recibir nuestros correos, responde STOP.">To stop receiving our emails, reply with STOP.</span>
+      <span data-en="Examples on this page are illustrative." data-es="Los ejemplos de esta página son ilustrativos.">Examples on this page are illustrative.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= CHAT WIDGET — NOVA, live AI assistant ================= -->
+<div class="chatfab" id="chatfab">
+  <button type="button" id="chat-toggle" aria-label="Chat with NOVA" aria-expanded="false">
+    <img src="assets/nova.webp" alt="" />
+    <span class="chatfab-dot" aria-hidden="true"></span>
+  </button>
+  <section class="chatpanel" id="chat-panel" aria-label="Chat with NOVA" hidden>
+    <header class="chatpanel-head">
+      <img src="assets/nova.webp" alt="NOVA" />
+      <div><b>NOVA · DOMINUS</b><small id="chat-status" class="quick" data-en="Quick answers — live assistant activates on launch" data-es="Respuestas rápidas — el asistente en vivo se activa al publicar">Quick answers — live assistant activates on launch</small></div>
+      <button type="button" id="chat-close" aria-label="Close chat">×</button>
+    </header>
+    <div class="chatpanel-body" id="chat-log" aria-live="polite"></div>
+    <div class="chat-chips" id="chat-chips"></div>
+    <form class="chat-input" id="chat-form">
+      <input type="text" id="chat-text" autocomplete="off" placeholder="Ask about prices, services…" aria-label="Message" />
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </section>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var LANG = "en";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---------- i18n ---------- */
+  function applyLang(lang){
+    LANG = lang;
+    document.documentElement.lang = lang;
+    var nodes = document.querySelectorAll("[data-en]");
+    for (var i=0;i<nodes.length;i++){
+      var v = nodes[i].getAttribute("data-"+lang);
+      if (v !== null) nodes[i].innerHTML = v;
+    }
+    document.getElementById("btn-en").setAttribute("aria-pressed", lang==="en" ? "true":"false");
+    document.getElementById("btn-es").setAttribute("aria-pressed", lang==="es" ? "true":"false");
+    document.title = lang==="es"
+      ? "DOMINUS — Que ningún cliente se quede sin respuesta | Recepcionista IA y páginas web"
+      : "DOMINUS — Never miss a customer again | AI receptionist & websites for small businesses";
+    buildMarquee();
+    playChat();
+    updateWidgetLang();
+  }
+  document.getElementById("btn-en").addEventListener("click", function(){ applyLang("en"); });
+  document.getElementById("btn-es").addEventListener("click", function(){ applyLang("es"); });
+
+  /* ---------- marquee ---------- */
+  var niches = {
+    en: ["DENTAL CLINICS","RESTAURANTS","GYMS","BEAUTY SALONS","BAKERIES","ROOFING","LAWN CARE","CAFÉS","CATERING","AUTO REPAIR"],
+    es: ["CLÍNICAS DENTALES","RESTAURANTES","GIMNASIOS","SALONES DE BELLEZA","PANADERÍAS","TECHADO","JARDINERÍA","CAFÉS","CATERING","TALLERES"]
+  };
+  function buildMarquee(){
+    var list = niches[LANG], html = "";
+    for (var r=0;r<2;r++) for (var i=0;i<list.length;i++) html += "<span><b>◆</b>&nbsp; "+list[i]+"</span>";
+    document.getElementById("marquee").innerHTML = html;
+  }
+
+  /* ---------- chat demo ---------- */
+  var chats = {
+    en: [
+      {cls:"sys", text:"— today 9:41 pm — the owner is busy with a customer —"},
+      {cls:"in",  text:"hii do u have an appoinment tomorow morning??"},
+      {cls:"aura",text:"Hi! Of course 😊 Tomorrow we have 9:00 and 11:30 open. Which one works better for you?"},
+      {cls:"in",  text:"9 is perfect, its for a cleaning"},
+      {cls:"aura",text:"Done! You're booked tomorrow at 9:00 for a cleaning. I'll remind you the day before so you don't miss it.", stamp:"✓ BOOKED"},
+      {cls:"sys", text:"— answered in seconds · no call needed —"}
+    ],
+    es: [
+      {cls:"sys", text:"— hoy 9:41 pm — el dueño está ocupado con un cliente —"},
+      {cls:"in",  text:"holaa tienen sita para manana en la manana??"},
+      {cls:"aura",text:"¡Hola! Claro que sí 😊 Mañana tenemos 9:00 y 11:30 disponibles. ¿Cuál te queda mejor?"},
+      {cls:"in",  text:"la de las 9, es para una limpieza"},
+      {cls:"aura",text:"¡Listo! Quedaste agendada mañana a las 9:00 para una limpieza. Te recuerdo un día antes para que no se te pase.", stamp:"✓ AGENDADO"},
+      {cls:"sys", text:"— respondido en segundos · sin llamadas —"}
+    ]
+  };
+  var timers = [];
+  function clearTimers(){ for (var i=0;i<timers.length;i++) clearTimeout(timers[i]); timers=[]; }
+  function playChat(){
+    clearTimers();
+    var body = document.getElementById("chat-body");
+    var typing = document.getElementById("typing");
+    var old = body.querySelectorAll(".msg");
+    for (var i=0;i<old.length;i++) old[i].remove();
+    var seq = chats[LANG];
+    if (reduced){ seq.forEach(function(m){ addMsg(body, m, true); }); return; }
+    var t = 500;
+    seq.forEach(function(m, idx){
+      if (m.cls === "aura"){
+        timers.push(setTimeout(function(){ typing.classList.add("on"); }, t)); t += 1100;
+        timers.push(setTimeout(function(){ typing.classList.remove("on"); addMsg(body, m, false); }, t)); t += 1500;
+      } else {
+        timers.push(setTimeout(function(){ addMsg(body, m, false); }, t)); t += (m.cls==="sys" ? 700 : 1400);
+      }
+    });
+  }
+  function addMsg(body, m, instant){
+    var d = document.createElement("div");
+    d.className = "msg " + m.cls;
+    d.textContent = m.text;
+    if (m.stamp){ var s=document.createElement("span"); s.className="stamp"; s.textContent=m.stamp; d.appendChild(document.createElement("br")); d.appendChild(s); }
+    body.insertBefore(d, document.getElementById("typing"));
+    if (instant) d.classList.add("show");
+    else requestAnimationFrame(function(){ requestAnimationFrame(function(){ d.classList.add("show"); }); });
+  }
+  document.getElementById("replay").addEventListener("click", playChat);
+
+  /* ---------- reveal on scroll ---------- */
+  var rev = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduced){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {threshold:.12});
+    rev.forEach(function(el){ io.observe(el); });
+  } else { rev.forEach(function(el){ el.classList.add("in"); }); }
+  /* once the rise animation ends, free the transform so 3D tilt can use it */
+  rev.forEach(function(el){ el.addEventListener("animationend", function(){ el.style.animation = "none"; }); });
+
+  /* ---------- contact form -> mailto ---------- */
+  var svcNames = {
+    en:{aura:"Aura — AI receptionist",webai:"AI assistant for my website (premium)",newweb:"A new website — I don't have one",restore:"Restore / improve my current website",legal:"Legal pages & trust details",notsure:"Not sure yet — analyze my business"},
+    es:{aura:"Aura — recepcionista con IA",webai:"Asistente IA para mi web (premium)",newweb:"Una web nueva — no tengo ninguna",restore:"Restaurar / mejorar mi web actual",legal:"Páginas legales y confianza",notsure:"Aún no sé — analicen mi negocio"}
+  };
+  document.getElementById("contact-form").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var name = document.getElementById("f-name").value.trim();
+    var biz  = document.getElementById("f-biz").value.trim();
+    var email= document.getElementById("f-email").value.trim();
+    var phone= document.getElementById("f-phone").value.trim();
+    var svc  = document.getElementById("f-service").value;
+    var msg  = document.getElementById("f-msg").value.trim();
+    var ok = document.getElementById("form-ok");
+    if (!name || !biz || !email || email.indexOf("@") < 1){
+      ok.classList.add("show");
+      ok.style.borderColor = "var(--red)"; ok.style.color = "var(--red)"; ok.style.background = "rgba(255,90,90,.1)";
+      ok.textContent = LANG==="es" ? "Faltan tu nombre, el negocio o un correo válido — revísalos e inténtalo de nuevo." : "Your name, business or a valid email is missing — check them and try again.";
+      return;
+    }
+    var L = LANG==="es"
+      ? {subj:"Análisis gratis DOMINUS — ", name:"Nombre", biz:"Negocio", email:"Correo", phone:"Teléfono", svc:"Servicio de interés", extra:"Mensaje"}
+      : {subj:"DOMINUS free analysis — ", name:"Name", biz:"Business", email:"Email", phone:"Phone", svc:"Service of interest", extra:"Message"};
+    var lines = [L.name+": "+name, L.biz+": "+biz, L.email+": "+email];
+    if (phone) lines.push(L.phone+": "+phone);
+    lines.push(L.svc+": "+svcNames[LANG][svc]);
+    if (msg) lines.push("", L.extra+":", msg);
+    var href = "mailto:dominusaurelio24@gmail.com?subject=" + encodeURIComponent(L.subj + biz) + "&body=" + encodeURIComponent(lines.join("\n"));
+    ok.classList.add("show");
+    ok.style.borderColor = ""; ok.style.color = ""; ok.style.background = "";
+    ok.textContent = LANG==="es" ? "Abriendo tu correo con el mensaje listo. Si no se abre, escríbenos a dominusaurelio24@gmail.com" : "Opening your email app with the message ready. If it doesn't open, write to us at dominusaurelio24@gmail.com";
+    window.location.href = href;
+  });
+
+  /* ---------- light 3D tilt + parallax (fine pointer only, GPU transforms) ---------- */
+  var finePointer = window.matchMedia("(pointer:fine)").matches;
+  if (finePointer && !reduced){
+    var heroVis = document.querySelector(".hero-visual");
+    var tiltRaf = null;
+    if (heroVis){
+      heroVis.addEventListener("pointermove", function(ev){
+        var r = heroVis.getBoundingClientRect();
+        var px = (ev.clientX - r.left)/r.width - .5, py = (ev.clientY - r.top)/r.height - .5;
+        if (tiltRaf) cancelAnimationFrame(tiltRaf);
+        tiltRaf = requestAnimationFrame(function(){
+          var stage = heroVis.querySelector(".nova-stage"), phone = heroVis.querySelector(".phone");
+          if (stage){ stage.style.setProperty("--rx", (-py*6).toFixed(2)+"deg"); stage.style.setProperty("--ry", (px*7).toFixed(2)+"deg"); }
+          if (phone){ phone.style.setProperty("--rx2", (-py*4).toFixed(2)+"deg"); phone.style.setProperty("--ry2", (px*5).toFixed(2)+"deg"); }
+        });
+      });
+      heroVis.addEventListener("pointerleave", function(){
+        var stage = heroVis.querySelector(".nova-stage"), phone = heroVis.querySelector(".phone");
+        if (stage){ stage.style.setProperty("--rx","0deg"); stage.style.setProperty("--ry","0deg"); }
+        if (phone){ phone.style.setProperty("--rx2","0deg"); phone.style.setProperty("--ry2","0deg"); }
+      });
+    }
+    document.querySelectorAll(".svc,.price,.ex,.step").forEach(function(card){
+      card.addEventListener("pointermove", function(ev){
+        var r = card.getBoundingClientRect();
+        var px = (ev.clientX - r.left)/r.width - .5, py = (ev.clientY - r.top)/r.height - .5;
+        card.style.transform = "perspective(900px) rotateX("+(-py*6).toFixed(2)+"deg) rotateY("+(px*6).toFixed(2)+"deg) translateY(-4px)";
+      });
+      card.addEventListener("pointerleave", function(){ card.style.transform = ""; });
+    });
+  }
+
+  /* ---------- NOVA chat widget (live Gemini via backend, quick answers offline) ---------- */
+  /* Set CHAT_API_URL to the deployed backend when it is live, e.g.
+     "https://dominus-web-assistant.onrender.com/api/chat".
+     While empty (or if the backend does not answer), the widget replies
+     with built-in quick answers taken from this page's own facts. */
+  var CHAT_API_URL = "";
+  if (window.DOMINUS_CHAT_API) CHAT_API_URL = window.DOMINUS_CHAT_API;
+  var chatSessionId = "web-" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+  var chatLive = false, chatGreeted = false, chatOpen = false, chatGreetEl = null;
+  var chatPanel = document.getElementById("chat-panel"),
+      chatLog = document.getElementById("chat-log"),
+      chatStatus = document.getElementById("chat-status"),
+      chatInput = document.getElementById("chat-text"),
+      chatChips = document.getElementById("chat-chips");
+
+  var CHAT_STR = {
+    en: {
+      live: "Live assistant — powered by Gemini",
+      quick: "Quick answers — live assistant activates on launch",
+      hello: "Hi! I'm NOVA, the DOMINUS assistant. Ask me about our services, prices, or the free analysis — in English or Spanish.",
+      placeholder: "Ask about prices, services…",
+      chips: [["Prices","What are your prices?"],["Services","What services do you offer?"],["Free analysis","How does the free analysis work?"],["Contact","How can I contact you?"]]
+    },
+    es: {
+      live: "Asistente en vivo — con Gemini",
+      quick: "Respuestas rápidas — el asistente en vivo se activa al publicar",
+      hello: "¡Hola! Soy NOVA, el asistente de DOMINUS. Pregúntame por nuestros servicios, precios o el análisis gratis — en inglés o español.",
+      placeholder: "Pregunta por precios, servicios…",
+      chips: [["Precios","¿Cuáles son sus precios?"],["Servicios","¿Qué servicios ofrecen?"],["Análisis gratis","¿Cómo funciona el análisis gratis?"],["Contacto","¿Cómo puedo contactarlos?"]]
+    }
+  };
+
+  /* Quick answers: only facts from this page. Used while the live backend
+     is not deployed or does not answer. Never invents anything. */
+  function localAnswer(q, lang){
+    var s = " " + q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "") + " ";
+    var es = lang === "es";
+    if (/\b(hola|buenas|hey|hello|hi|que tal)\b/.test(s))
+      return es ? "¡Hola! Soy NOVA, el asistente de DOMINUS. Pregúntame por nuestros servicios, precios o el análisis gratis." : "Hi! I'm NOVA, the DOMINUS assistant. Ask me about our services, prices, or the free analysis.";
+    if (/(precio|price|cuesta|cost|plan|cuanto|vale)/.test(s))
+      return es ? "Nuestros precios: Plan C USD 990 + 65/mes, Plan B USD 1.090 + 75/mes, Plan A USD 1.190 + 90/mes. La limpieza y restauración de web es USD 890 pago único. El alcance exacto se confirma en tu propuesta escrita, después del análisis gratis." : "Our prices: Plan C $990 + $65/month, Plan B $1,090 + $75/month, Plan A $1,190 + $90/month. Website cleanup & restoration is $890 one-time. The exact scope is confirmed in your written proposal, after the free analysis.";
+    if (/(servicio|service|ofrecen|offer|que hacen|what do you do)/.test(s))
+      return es ? "Tenemos 5 servicios: (1) Aura, recepcionista digital con IA; (2) asistente IA en tu página web (premium); (3) páginas web nuevas; (4) restauración y mejora de webs viejas; (5) páginas legales y confianza (privacidad, términos, cookies, SSL)." : "We have 5 services: (1) Aura, AI digital receptionist; (2) AI assistant on your website (premium); (3) new websites; (4) restoration and improvement of old websites; (5) legal pages and trust details (privacy, terms, cookies, SSL).";
+    if (/(aura)/.test(s))
+      return es ? "Aura es nuestra recepcionista digital con IA: responde al instante 24/7, agenda citas y reservas, hace seguimiento y recuerda la cita un día antes cuando aplica. Se adapta a tus servicios, precios y estilo, y responde en inglés y español." : "Aura is our AI digital receptionist: it answers instantly 24/7, books appointments and reservations, follows up, and reminds customers the day before when it applies. It adapts to your services, prices and tone, and answers in English and Spanish.";
+    if (/(nueva|no tengo|sin web|sin pagina|new website|don.t have)/.test(s))
+      return es ? "Si tu negocio no tiene página web, la construimos: rápida, moderna y pensada para el celular, con tus servicios, precios y ubicación. Pídela con el análisis gratis." : "If your business has no website, we build one for you: fast, modern and phone-first, with your services, prices and location. Ask for it with the free analysis.";
+    if (/(restaur|vieja|old|roto|broken|mejorar|arreglar|restore)/.test(s))
+      return es ? "Restauramos webs viejas o rotas: auditamos lo que es visible públicamente, limpiamos, modernizamos el diseño y arreglamos lo que falla. La limpieza y restauración es USD 890 pago único." : "We restore old or broken websites: we audit what's publicly visible, clean it up, modernize the design and fix what's broken. Cleanup & restoration is $890 one-time.";
+    if (/(legal|privacidad|privacy|terminos|terms|cookie|ssl)/.test(s))
+      return es ? "Añadimos las páginas legales que le faltan a tu web: política de privacidad, términos, aviso de cookies y conexión segura (SSL), para que tu negocio se vea completo y confiable." : "We add the legal pages your website is missing: privacy policy, terms, cookie notice and a secure connection (SSL), so your business looks complete and trustworthy.";
+    if (/(asistente|assistant)/.test(s))
+      return es ? "El asistente IA en tu página web es un servicio premium, separado de Aura: vive en tu propia web, atiende a los visitantes ahí mismo y los guía a reservar o comprar. Yo soy el ejemplo en vivo de ese servicio." : "The AI assistant on your website is a premium service, separate from Aura: it lives on your own website, helps visitors right there, and guides them to book or buy. I'm the live example of that service.";
+    if (/(contacto|contact|telefono|phone|correo|email|direccion|address|donde)/.test(s))
+      return es ? "Puedes escribirnos a dominusaurelio24@gmail.com o llamarnos al +57 311 348 9707. Dirección postal: Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040." : "You can write to dominusaurelio24@gmail.com or call +57 311 348 9707. Postal address: Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040.";
+    if (/(humano|human|persona|agent|representative)/.test(s))
+      return es ? "Claro, te paso con el equipo: escríbenos a dominusaurelio24@gmail.com o llama al +57 311 348 9707. Te respondemos en días hábiles." : "Of course — here's the team: write to dominusaurelio24@gmail.com or call +57 311 348 9707. We reply on business days.";
+    if (/(analisis|analysis|demo|empezar|start|gratis|free)/.test(s))
+      return es ? "El análisis gratis es el primer paso: revisamos tu presencia pública y te enviamos una propuesta breve por escrito con lo que encontramos y el precio exacto. Solo si te interesa construimos una demo. Déjanos tus datos en el formulario de contacto de esta página." : "The free analysis is the first step: we review your public presence and send you a short written proposal with what we found and the exact price. Only if you're interested do we build a demo. Leave your details in the contact form on this page.";
+    if (/(gracias|thanks|thank)/.test(s))
+      return es ? "¡De nada! Si quieres empezar, pide el análisis gratis en el formulario de esta página." : "You're welcome! If you'd like to start, request the free analysis in the form on this page.";
+    if (/(horario|hours|horas|abierto|open)/.test(s))
+      return es ? "Aura responde 24/7. Nuestro equipo responde en días hábiles." : "Aura answers 24/7. Our team replies on business days.";
+    return es ? "Puedo ayudarte con los servicios de DOMINUS, los precios, el análisis gratis o el contacto. Prueba preguntando por precios o servicios." : "I can help with DOMINUS services, prices, the free analysis, or contact details. Try asking about prices or services.";
+  }
+
+  function chatPush(text, cls){
+    var d = document.createElement("div");
+    d.className = "msg " + cls + " show";
+    d.textContent = text;
+    chatLog.appendChild(d);
+    chatLog.scrollTop = chatLog.scrollHeight;
+    return d;
+  }
+  function chatTyping(on){
+    var t = document.getElementById("chat-typing");
+    if (on && !t){
+      t = document.createElement("div");
+      t.className = "typing on"; t.id = "chat-typing";
+      t.innerHTML = "<i></i><i></i><i></i>";
+      chatLog.appendChild(t);
+    }
+    if (!on && t) t.remove();
+    chatLog.scrollTop = chatLog.scrollHeight;
+  }
+  function setLive(on){
+    chatLive = on;
+    chatStatus.textContent = on ? CHAT_STR[LANG].live : CHAT_STR[LANG].quick;
+    chatStatus.classList.toggle("quick", !on);
+  }
+  async function chatSend(text){
+    var q = (text || "").trim();
+    if (!q) return;
+    chatPush(q, "out");
+    chatInput.value = "";
+    chatTyping(true);
+    var lang = LANG;
+    if (CHAT_API_URL){
+      try {
+        var ctl = new AbortController();
+        var to = setTimeout(function(){ ctl.abort(); }, 25000);
+        var res = await fetch(CHAT_API_URL, {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({message: q, sessionId: chatSessionId, lang: lang}),
+          signal: ctl.signal
+        });
+        clearTimeout(to);
+        if (res.ok){
+          var data = await res.json();
+          chatTyping(false);
+          if (data && data.reply){ setLive(true); chatPush(data.reply, "aura"); return; }
+        }
+      } catch (e){ /* fall through to quick answers */ }
+    }
+    chatTyping(false);
+    chatPush(localAnswer(q, lang), "aura");
+  }
+  function buildChips(){
+    chatChips.innerHTML = "";
+    CHAT_STR[LANG].chips.forEach(function(c){
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = c[0];
+      b.addEventListener("click", function(){ chatSend(c[1]); });
+      chatChips.appendChild(b);
+    });
+    chatInput.placeholder = CHAT_STR[LANG].placeholder;
+  }
+  function updateWidgetLang(){
+    buildChips();
+    if (chatGreetEl) chatGreetEl.textContent = CHAT_STR[LANG].hello;
+    chatStatus.textContent = chatLive ? CHAT_STR[LANG].live : CHAT_STR[LANG].quick;
+    chatStatus.classList.toggle("quick", !chatLive);
+  }
+  function chatSetOpen(open){
+    chatOpen = open;
+    document.getElementById("chat-toggle").setAttribute("aria-expanded", open ? "true" : "false");
+    if (open){
+      chatPanel.hidden = false;
+      requestAnimationFrame(function(){ chatPanel.classList.remove("closing"); });
+      if (!chatGreeted){ chatGreeted = true; chatGreetEl = chatPush(CHAT_STR[LANG].hello, "aura"); }
+      setTimeout(function(){ chatInput.focus(); }, 250);
+    } else {
+      chatPanel.classList.add("closing");
+      setTimeout(function(){ chatPanel.hidden = true; }, 220);
+    }
+  }
+  document.getElementById("chat-toggle").addEventListener("click", function(){ chatSetOpen(!chatOpen); });
+  document.getElementById("chat-close").addEventListener("click", function(){ chatSetOpen(false); });
+  document.getElementById("chat-form").addEventListener("submit", function(ev){ ev.preventDefault(); chatSend(chatInput.value); });
+  updateWidgetLang();
+
+  buildMarquee();
+  playChat();
+})();
+</script>
+</body>
+</html>
