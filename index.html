@@ -4,14 +4,14 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="DOMINUS — AI receptionist Aura, AI website assistant, new websites, website restoration and trust pages for small businesses in Miami. Bilingual EN/ES, 24/7." />
+<meta name="description" content="DOMINUS — Aura, the digital receptionist, plus 7 more digital employees with live demos, new websites, website restoration and trust pages for small businesses in Miami. Bilingual EN/ES, 24/7." />
 <meta name="theme-color" content="#070A1A" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="DOMINUS — Never miss a customer again | AI receptionist &amp; websites for small businesses" />
-<meta property="og:description" content="DOMINUS — AI receptionist Aura, AI website assistant, new websites, website restoration and trust pages for small businesses in Miami. Bilingual EN/ES, 24/7." />
+<meta property="og:description" content="DOMINUS — Aura, the digital receptionist, plus 7 more digital employees with live demos, new websites, website restoration and trust pages for small businesses in Miami. Bilingual EN/ES, 24/7." />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="DOMINUS — Never miss a customer again | AI receptionist &amp; websites for small businesses" />
-<meta name="twitter:description" content="DOMINUS — AI receptionist Aura, AI website assistant, new websites, website restoration and trust pages for small businesses in Miami. Bilingual EN/ES, 24/7." />
+<meta name="twitter:description" content="DOMINUS — Aura, the digital receptionist, plus 7 more digital employees with live demos, new websites, website restoration and trust pages for small businesses in Miami. Bilingual EN/ES, 24/7." />
 <link rel="icon" href="data:," />
 <title>DOMINUS — Never miss a customer again | AI receptionist & websites for small businesses</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -152,6 +152,32 @@ header{position:sticky;top:0;z-index:60;background:rgba(7,10,26,.88);backdrop-fi
 .svc .more{margin-top:18px;background:none;border:0;color:var(--gold-soft);font-family:var(--font-display);font-weight:800;font-size:.92rem;cursor:pointer;padding:12px 0;min-height:44px;text-align:left}
 .svc .more:hover{text-decoration:underline}
 @media(max-width:900px){.svc.featured,.svc.half,.svc.third{grid-column:span 6}.svc.featured .cols{grid-template-columns:1fr}}
+
+/* ---------- catálogo de empleados digitales ---------- */
+#empleados{background:linear-gradient(180deg,rgba(11,16,48,.85),rgba(7,10,26,.82))}
+.emp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.emp{background:var(--card);border:1px solid var(--border-soft);border-radius:var(--radius-lg);padding:28px 26px;position:relative;display:flex;flex-direction:column;transition:transform .18s ease,border-color .18s ease}
+.emp:hover{transform:translateY(-5px);border-color:var(--gold)}
+.emp .num{font-family:var(--font-mono);font-size:.75rem;font-weight:700;color:var(--faint);letter-spacing:.1em}
+.emp .icon{width:54px;height:54px;border-radius:15px;background:var(--panel);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin:16px 0 18px}
+.emp .icon svg{width:27px;height:27px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.emp h3{font-size:1.28rem;font-weight:800;margin-bottom:6px}
+.emp .role{color:var(--gold-soft);font-weight:700;font-size:.98rem;margin:0 0 12px}
+.emp .pain{color:var(--ink-soft);font-size:.95rem;margin:0 0 16px;flex:1}
+.emp .pain b{display:block;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.07em;color:var(--red);margin-bottom:4px}
+.emp .tag{position:absolute;top:22px;right:22px;background:var(--gold-dim);color:var(--gold-soft);border:1px solid var(--gold);font-family:var(--font-mono);font-size:.66rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.06em}
+.emp .price-line{border-top:1px solid var(--border-soft);padding-top:16px;margin-bottom:18px}
+.emp .price-line .amt{font-family:var(--font-display);font-weight:900;font-size:1.7rem;line-height:1.1}
+.emp .price-line .amt small{font-size:.85rem;color:var(--ink-soft);font-weight:700}
+.emp .price-line .sub{color:var(--muted);font-size:.86rem;margin:4px 0 0}
+.emp .quote{font-family:var(--font-display);font-weight:800;font-size:1.02rem;color:var(--ink)}
+.emp .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.emp.featured{grid-column:span 6;background:linear-gradient(120deg,var(--card2),var(--card));border-color:var(--gold)}
+.emp.half{grid-column:span 3}
+.emp.third{grid-column:span 2}
+@media(max-width:900px){.emp.featured,.emp.half,.emp.third{grid-column:span 6}}
+.chatpanel-body .msg{white-space:pre-wrap;word-break:break-word}
+.chatpanel-body .msg strong{font-weight:800}
 
 /* ---------- steps ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
@@ -295,6 +321,7 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
       <span><span class="word">DOMI<span>NUS</span></span><small data-en="COMMERCIAL TEAM" data-es="EQUIPO COMERCIAL">COMMERCIAL TEAM</small></span>
     </a>
     <nav class="nav-links" aria-label="Main">
+      <a href="#empleados" data-en="Digital employees" data-es="Empleados digitales">Digital employees</a>
       <a href="#services" data-en="Services" data-es="Servicios">Services</a>
       <a href="#how" data-en="How it works" data-es="Cómo funciona">How it works</a>
       <a href="#examples" data-en="Examples" data-es="Ejemplos">Examples</a>
@@ -379,14 +406,14 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
         <span class="num">SERVICE 02</span>
         <span class="tag">PREMIUM</span>
         <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M7 21h10"/></svg></div>
-        <h3 data-en="AI assistant on your website" data-es="Asistente IA en tu página web">AI assistant on your website</h3>
-        <p data-en="A smart assistant on your own website that answers visitors on the spot — your services, prices, hours — and guides them to book or buy. Premium, separate from Aura." data-es="Un asistente inteligente en tu propia web que atiende al visitante ahí mismo — tus servicios, precios, horarios — y lo guía a reservar o comprar. Premium, separado de Aura.">A smart assistant on your own website that answers visitors on the spot — your services, prices, hours — and guides them to book or buy. Premium, separate from Aura.</p>
+        <h3 data-en="Web — digital receptionist on your website" data-es="Web — recepcionista digital en tu página web">Web — digital receptionist on your website</h3>
+        <p data-en="A digital receptionist on your own website that answers visitors on the spot — your services, prices, hours — and guides them to book or buy. Separate from Aura, who works on your messaging channels." data-es="Una recepcionista digital en tu propia web que atiende al visitante ahí mismo — tus servicios, precios, horarios — y lo guía a reservar o comprar. Separada de Aura, que trabaja en tus canales de mensajería.">A digital receptionist on your own website that answers visitors on the spot — your services, prices, hours — and guides them to book or buy. Separate from Aura, who works on your messaging channels.</p>
         <ul>
           <li data-en="Greets and helps every visitor, day and night" data-es="Saluda y ayuda a cada visitante, día y noche">Greets and helps every visitor, day and night</li>
           <li data-en="Trained only on your business information" data-es="Entrenado solo con la información de tu negocio">Trained only on your business information</li>
           <li data-en="Turns visits into bookings, orders and leads" data-es="Convierte visitas en reservas, pedidos y contactos">Turns visits into bookings, orders and leads</li>
         </ul>
-        <button class="more" type="button" data-ask-en="Tell me about the website assistant" data-ask-es="Cuéntame sobre el asistente para mi web" data-en="Try it live — ask the assistant →" data-es="Pruébalo en vivo — pregúntale al asistente →">Try it live — ask the assistant →</button>
+        <button class="more" type="button" data-ask-en="Tell me about Web, the digital receptionist for my website" data-ask-es="Cuéntame sobre Web, la recepcionista digital para mi página" data-en="Try it live — ask in the chat →" data-es="Pruébalo en vivo — pregunta en el chat →">Try it live — ask in the chat →</button>
       </article>
 
       <article class="svc half reveal">
@@ -397,7 +424,7 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
         <ul>
           <li data-en="Phone-first design — that's where customers look" data-es="Diseño primero para el celular — ahí miran los clientes">Phone-first design — that's where customers look</li>
           <li data-en="Services, prices, hours and map, clearly shown" data-es="Servicios, precios, horarios y mapa, bien claros">Services, prices, hours and map, clearly shown</li>
-          <li data-en="Ready to connect with Aura and the web assistant" data-es="Lista para conectar con Aura y el asistente web">Ready to connect with Aura and the web assistant</li>
+          <li data-en="Ready to connect with Aura and Web, your digital employees" data-es="Lista para conectar con Aura y Web, tus empleados digitales">Ready to connect with Aura and Web, your digital employees</li>
         </ul>
         <button class="more" type="button" data-ask-en="I need a new website" data-ask-es="Necesito una página web nueva" data-en="More info →" data-es="Más información →">More info →</button>
       </article>
@@ -431,6 +458,144 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
     </div>
     <div class="sec-cta reveal">
       <p data-en="Not sure which one you need? Start with the analysis — it's free, and it tells you." data-es="¿No sabes cuál necesitas? Empieza con el análisis — es gratis, y te lo dice.">Not sure which one you need? Start with the analysis — it's free, and it tells you.</p>
+      <a class="btn btn-gold" href="#contact" data-en="Get my free analysis →" data-es="Quiero mi análisis gratis →">Get my free analysis →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATÁLOGO: EMPLEADOS DIGITALES ================= -->
+<section id="empleados">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">&gt; dominus · <span class="gold" data-en="digital employees" data-es="empleados digitales">digital employees</span></p>
+      <h2 data-en="Eight digital employees. Try each one live." data-es="Ocho empleados digitales. Prueba cada uno en vivo.">Eight digital employees. Try each one live.</h2>
+      <p data-en="Each one does one job, trained on your business's services, prices and way of working. The demos use fictional businesses — yours is built with your real data. The first reply can take a few seconds while the demo wakes up." data-es="Cada uno hace un solo trabajo, entrenado con los servicios, precios y forma de trabajar de su negocio. Las demos usan negocios ficticios — el suyo se construye con sus datos reales. La primera respuesta puede tardar unos segundos mientras la demo despierta.">Each one does one job, trained on your business's services, prices and way of working. The demos use fictional businesses — yours is built with your real data. The first reply can take a few seconds while the demo wakes up.</p>
+    </div>
+    <div class="emp-grid">
+      <article class="emp featured reveal">
+        <span class="num">EMPLOYEE 01</span>
+        <span class="tag" data-en="MOST REQUESTED" data-es="EL MÁS PEDIDO">MOST REQUESTED</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></div>
+        <h3>AURA</h3>
+        <p class="role" data-en="Digital receptionist, trained on your business's services and prices" data-es="Recepcionista digital, entrenada con los servicios y precios de su negocio">Digital receptionist, trained on your business's services and prices</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Clinics, salons, spas and restaurants that lose bookings because nobody answers messages in time — nights and weekends included. Aura replies in seconds, books, follows up and reminds." data-es="Clínicas, salones, spas y restaurantes que pierden citas porque nadie contesta los mensajes a tiempo — noches y fines de semana incluidos. Aura responde en segundos, agenda, hace seguimiento y recuerda.">Clinics, salons, spas and restaurants that lose bookings because nobody answers messages in time — nights and weekends included. Aura replies in seconds, books, follows up and reminds.</span></p>
+        <div class="price-line">
+          <div class="amt">$990<small> USD</small></div>
+          <p class="sub" data-en="+ $89/month for the first 6 months, then $99/month from month 7 — Miami price, confirmed in writing before you pay. In Colombia or Mexico? Write to us and we confirm your country's price in writing." data-es="+ US$89/mes los primeros 6 meses, luego US$99/mes desde el mes 7 — precio Miami, confirmado por escrito antes de pagar. ¿Estás en Colombia o México? Escríbenos y te confirmamos el precio de tu país por escrito.">+ $89/month for the first 6 months, then $99/month from month 7 — Miami price, confirmed in writing before you pay. In Colombia or Mexico? Write to us and we confirm your country's price in writing.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://dominusaurelio24-a11y.github.io/dominus-receptionist-live-demo/public/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="aura" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+      <article class="emp half reveal">
+        <span class="num">EMPLOYEE 02</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div>
+        <h3>Comercial</h3>
+        <p class="role" data-en="Digital employee trained on your business's services and prices — finds and follows up new customers" data-es="Empleado digital entrenado con los servicios y precios de su negocio — consigue clientes y les hace seguimiento">Digital employee trained on your business's services and prices — finds and follows up new customers</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Businesses that live off word of mouth and have no sales team: it discovers prospects, diagnoses what they are losing, reaches out and follows up until they answer." data-es="Negocios que viven del boca a boca y no tienen equipo comercial: descubre prospectos, diagnostica qué están perdiendo, contacta y hace seguimiento hasta que responden.">Businesses that live off word of mouth and have no sales team: it discovers prospects, diagnoses what they are losing, reaches out and follows up until they answer.</span></p>
+        <div class="price-line">
+          <span class="quote" data-en="Quote based on your business" data-es="Cotización según su negocio">Quote based on your business</span>
+          <p class="sub" data-en="Exact price in your written proposal, after the free analysis." data-es="Precio exacto en su propuesta escrita, después del análisis gratis.">Exact price in your written proposal, after the free analysis.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://dominusaurelio24-a11y.github.io/comercial-especialista-digital/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="comercial" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+      <article class="emp half reveal">
+        <span class="num">EMPLOYEE 03</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3 3M15.4 15.4l3 3M18.4 5.6l-3 3M8.6 15.4l-3 3"/></svg></div>
+        <h3>Soporte</h3>
+        <p class="role" data-en="Digital employee trained on your business's services and prices — answers customers after the sale" data-es="Empleado digital entrenado con los servicios y precios de su negocio — atiende a sus clientes después de la venta">Digital employee trained on your business's services and prices — answers customers after the sale</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Shops, clinics and academies drowning in “where is my order?”, returns and warranty questions. It resolves what it can and hands the rest to a person, with the full conversation." data-es="Tiendas, clínicas y academias ahogadas en «¿dónde está mi pedido?», devoluciones y garantías. Resuelve lo que puede y pasa el resto a una persona, con la conversación completa.">Shops, clinics and academies drowning in “where is my order?”, returns and warranty questions. It resolves what it can and hands the rest to a person, with the full conversation.</span></p>
+        <div class="price-line">
+          <span class="quote" data-en="Quote based on your business" data-es="Cotización según su negocio">Quote based on your business</span>
+          <p class="sub" data-en="Exact price in your written proposal, after the free analysis." data-es="Precio exacto en su propuesta escrita, después del análisis gratis.">Exact price in your written proposal, after the free analysis.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://dominusaurelio24-a11y.github.io/soporte-especialista-digital/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="soporte" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+      <article class="emp third reveal">
+        <span class="num">EMPLOYEE 04</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+        <h3>Conocimiento</h3>
+        <p class="role" data-en="Digital employee trained on your business's services and prices — answers from your own documents, citing the source" data-es="Empleado digital entrenado con los servicios y precios de su negocio — responde desde sus propios documentos, citando la fuente">Digital employee trained on your business's services and prices — answers from your own documents, citing the source</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Teams answering the same questions a hundred times, each person differently. Every answer cites its source; when it doesn't know, it says so instead of inventing." data-es="Equipos respondiendo lo mismo cien veces, cada quien distinto. Cada respuesta cita su fuente; cuando no sabe, lo dice en vez de inventar.">Teams answering the same questions a hundred times, each person differently. Every answer cites its source; when it doesn't know, it says so instead of inventing.</span></p>
+        <div class="price-line">
+          <span class="quote" data-en="Quote based on your business" data-es="Cotización según su negocio">Quote based on your business</span>
+          <p class="sub" data-en="Exact price in your written proposal, after the free analysis." data-es="Precio exacto en su propuesta escrita, después del análisis gratis.">Exact price in your written proposal, after the free analysis.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://dominusaurelio24-a11y.github.io/conocimiento-especialista-digital/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="conocimiento" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+      <article class="emp third reveal">
+        <span class="num">EMPLOYEE 05</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
+        <h3>Entrega</h3>
+        <p class="role" data-en="Digital employee trained on your business's services and prices — puts every new customer up and running" data-es="Empleado digital entrenado con los servicios y precios de su negocio — pone en marcha a cada cliente que compra">Digital employee trained on your business's services and prices — puts every new customer up and running</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Businesses whose sales go cold after closing: onboarding, checklists, quality control and follow-through, so what was sold arrives well and on time." data-es="Negocios cuyas ventas se enfrían después de cerrar: puesta en marcha, listas de verificación, control de calidad y seguimiento, para que lo vendido llegue bien y a tiempo.">Businesses whose sales go cold after closing: onboarding, checklists, quality control and follow-through, so what was sold arrives well and on time.</span></p>
+        <div class="price-line">
+          <span class="quote" data-en="Quote based on your business" data-es="Cotización según su negocio">Quote based on your business</span>
+          <p class="sub" data-en="Exact price in your written proposal, after the free analysis." data-es="Precio exacto en su propuesta escrita, después del análisis gratis.">Exact price in your written proposal, after the free analysis.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://dominusaurelio24-a11y.github.io/entrega-especialista-digital/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="entrega" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+      <article class="emp third reveal">
+        <span class="num">EMPLOYEE 06</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></div>
+        <h3>Web</h3>
+        <p class="role" data-en="Digital receptionist on your own website, trained on your business's services and prices" data-es="Recepcionista digital en su propia página web, entrenada con los servicios y precios de su negocio">Digital receptionist on your own website, trained on your business's services and prices</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Websites that get visits but nobody answers the visitor in the moment. It greets, answers and guides them to book or buy — right there on your page." data-es="Páginas web que reciben visitas pero nadie atiende al visitante en el momento. Saluda, responde y lo guía a reservar o comprar — ahí mismo, en su página.">Websites that get visits but nobody answers the visitor in the moment. It greets, answers and guides them to book or buy — right there on your page.</span></p>
+        <div class="price-line">
+          <span class="quote" data-en="Quote based on your business" data-es="Cotización según su negocio">Quote based on your business</span>
+          <p class="sub" data-en="Exact price in your written proposal, after the free analysis." data-es="Precio exacto en su propuesta escrita, después del análisis gratis.">Exact price in your written proposal, after the free analysis.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://dominusaurelio24-a11y.github.io/web-especialista-digital/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="web" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+      <article class="emp half reveal">
+        <span class="num">EMPLOYEE 07</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></div>
+        <h3>Marketing</h3>
+        <p class="role" data-en="Digital employee trained on your business's services and prices — measures what content works and recommends what to publish next" data-es="Empleado digital entrenado con los servicios y precios de su negocio — mide qué contenido funciona y recomienda qué publicar después">Digital employee trained on your business's services and prices — measures what content works and recommends what to publish next</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Businesses posting on social media blind, repeating what never worked. It reads the numbers, shows what actually brought customers and proposes the next topics — with evidence, never promising virality." data-es="Negocios que publican en redes a ciegas, repitiendo lo que nunca funcionó. Lee los números, muestra qué trajo clientes de verdad y propone los próximos temas — con evidencia, sin prometer viralidad.">Businesses posting on social media blind, repeating what never worked. It reads the numbers, shows what actually brought customers and proposes the next topics — with evidence, never promising virality.</span></p>
+        <div class="price-line">
+          <span class="quote" data-en="Quote based on your business" data-es="Cotización según su negocio">Quote based on your business</span>
+          <p class="sub" data-en="Exact price in your written proposal, after the free analysis." data-es="Precio exacto en su propuesta escrita, después del análisis gratis.">Exact price in your written proposal, after the free analysis.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://dominusaurelio24-a11y.github.io/marketing-consola-operador-demo/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="marketing" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+      <article class="emp half reveal">
+        <span class="num">EMPLOYEE 08</span>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+        <h3>Documentos</h3>
+        <p class="role" data-en="Digital employee trained on your business's services and prices — keeps your documents in order and answers citing the exact page" data-es="Empleado digital entrenado con los servicios y precios de su negocio — mantiene sus documentos en orden y responde citando la página exacta">Digital employee trained on your business's services and prices — keeps your documents in order and answers citing the exact page</p>
+        <p class="pain"><b data-en="WHO IT HURTS WITHOUT IT" data-es="PARA QUIÉN DUELE NO TENERLO">WHO IT HURTS WITHOUT IT</b><span data-en="Real-estate firms, builders and offices living on contracts, leases and paperwork: it indexes everything, summarizes, and answers in seconds with the document and page it came from. Nothing leaves without human review." data-es="Inmobiliarias, constructoras y oficinas que viven de contratos, arriendos y papeleo: lo indexa todo, resume y responde en segundos con el documento y la página de donde salió. Nada sale sin revisión humana.">Real-estate firms, builders and offices living on contracts, leases and paperwork: it indexes everything, summarizes, and answers in seconds with the document and page it came from. Nothing leaves without human review.</span></p>
+        <div class="price-line">
+          <span class="quote" data-en="Quote based on your business" data-es="Cotización según su negocio">Quote based on your business</span>
+          <p class="sub" data-en="Exact price in your written proposal, after the free analysis." data-es="Precio exacto en su propuesta escrita, después del análisis gratis.">Exact price in your written proposal, after the free analysis.</p>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-gold btn-sm" href="https://empleado-digital-documentos-demo.onrender.com/" target="_blank" rel="noopener" data-en="Try the live demo" data-es="Probar demo en vivo">Try the live demo</a>
+          <a class="btn btn-ghost btn-sm" href="#contact" data-service="documentos" data-en="I want this for my business" data-es="Quiero este para mi negocio">I want this for my business</a>
+        </div>
+      </article>
+    </div>
+    <div class="sec-cta reveal">
+      <p data-en="Not sure which one your business needs first? Start with the free analysis — it tells you." data-es="¿No sabes cuál necesita primero tu negocio? Empieza con el análisis gratis — te lo dice.">Not sure which one your business needs first? Start with the free analysis — it tells you.</p>
       <a class="btn btn-gold" href="#contact" data-en="Get my free analysis →" data-es="Quiero mi análisis gratis →">Get my free analysis →</a>
     </div>
   </div>
@@ -520,62 +685,53 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="kicker">&gt; dominus · <span class="gold" data-en="pricing" data-es="precios">pricing</span></p>
-      <h2 data-en="Clear prices. In writing. Before you pay." data-es="Precios claros. Por escrito. Antes de pagar.">Clear prices. In writing. Before you pay.</h2>
-      <p data-en="Three levels, by how much of your customer attention you want covered. Exact scope confirmed after the free analysis." data-es="Tres niveles, según cuánto de tu atención al cliente quieres cubrir. Alcance exacto confirmado tras el análisis gratis.">Three levels, by how much of your customer attention you want covered. Exact scope confirmed after the free analysis.</p>
+      <h2 data-en="One clear price. The rest, quoted for your business." data-es="Un precio claro. Lo demás, cotizado para su negocio.">One clear price. The rest, quoted for your business.</h2>
+      <p data-en="Aura has a published price. Every other digital employee is quoted based on your business — exact figure in your written proposal, after the free analysis, before you pay anything." data-es="Aura tiene precio publicado. Cada otro empleado digital se cotiza según su negocio — cifra exacta en su propuesta escrita, después del análisis gratis, antes de pagar nada.">Aura has a published price. Every other digital employee is quoted based on your business — exact figure in your written proposal, after the free analysis, before you pay anything.</p>
     </div>
     <div class="price-grid">
-      <article class="price reveal">
-        <span class="tier">PLAN C</span>
-        <h3 data-en="Essential" data-es="Esencial">Essential</h3>
-        <p class="for" data-en="For businesses starting to answer every message." data-es="Para negocios que empiezan a responder cada mensaje.">For businesses starting to answer every message.</p>
-        <div class="amount">$990<small> USD</small></div>
-        <p class="monthly">+ $65 <small data-en="/ month" data-es="/ mes">/ month</small></p>
-        <ul>
-          <li data-en="Aura answering your main channel, 24/7" data-es="Aura atendiendo tu canal principal, 24/7">Aura answering your main channel, 24/7</li>
-          <li data-en="Trained on your services and prices" data-es="Entrenada con tus servicios y precios">Trained on your services and prices</li>
-          <li data-en="Bilingual replies, EN / ES" data-es="Respuestas bilingües, EN / ES">Bilingual replies, EN / ES</li>
-        </ul>
-        <a class="btn btn-ghost" href="#contact" data-en="Start with the free analysis" data-es="Empezar con el análisis gratis">Start with the free analysis</a>
-      </article>
       <article class="price pop reveal">
-        <span class="pop-tag" data-en="MOST CHOSEN" data-es="EL MÁS ELEGIDO">MOST CHOSEN</span>
-        <span class="tier">PLAN B</span>
-        <h3 data-en="Complete" data-es="Completo">Complete</h3>
-        <p class="for" data-en="Attention + bookings, so nothing falls through." data-es="Atención + reservas, para que nada se escape.">Attention + bookings, so nothing falls through.</p>
-        <div class="amount">$1,090<small> USD</small></div>
-        <p class="monthly">+ $75 <small data-en="/ month" data-es="/ mes">/ month</small></p>
+        <span class="pop-tag" data-en="MOST REQUESTED" data-es="EL MÁS PEDIDO">MOST REQUESTED</span>
+        <span class="tier">AURA</span>
+        <h3 data-en="Digital receptionist" data-es="Recepcionista digital">Digital receptionist</h3>
+        <p class="for" data-en="Answers every customer in seconds, 24/7, on your business's channel." data-es="Atiende a cada cliente en segundos, 24/7, en el canal de su negocio.">Answers every customer in seconds, 24/7, on your business's channel.</p>
+        <div class="amount">$990<small> USD</small></div>
+        <p class="monthly">+ $89 <small data-en="/ month for the first 6 months, then $99/month from month 7 (Miami)" data-es="/ mes los primeros 6 meses, luego US$99/mes desde el mes 7 (Miami)">/ month for the first 6 months, then $99/month from month 7 (Miami)</small></p>
         <ul>
-          <li data-en="Everything in Plan C" data-es="Todo lo del Plan C">Everything in Plan C</li>
-          <li data-en="Appointment booking and reservations" data-es="Agenda de citas y reservas">Appointment booking and reservations</li>
-          <li data-en="Follow-up with quiet leads" data-es="Seguimiento a interesados que no volvieron">Follow-up with quiet leads</li>
-          <li data-en="Day-before reminders, when they apply" data-es="Recordatorios un día antes, cuando aplican">Day-before reminders, when they apply</li>
+          <li data-en="Trained on your services, prices and tone" data-es="Entrenada con sus servicios, precios y estilo">Trained on your services, prices and tone</li>
+          <li data-en="Books appointments, follows up and reminds" data-es="Agenda citas, hace seguimiento y recuerda">Books appointments, follows up and reminds</li>
+          <li data-en="Bilingual replies, EN / ES — you can read every conversation" data-es="Respuestas bilingües, EN / ES — puede leer cada conversación">Bilingual replies, EN / ES — you can read every conversation</li>
+          <li data-en="In Colombia or Mexico? We confirm your country's price in writing" data-es="¿En Colombia o México? Le confirmamos el precio de su país por escrito">In Colombia or Mexico? We confirm your country's price in writing</li>
         </ul>
-        <a class="btn btn-gold" href="#contact" data-en="Start with the free analysis" data-es="Empezar con el análisis gratis">Start with the free analysis</a>
+        <a class="btn btn-gold" href="https://dominusaurelio24-a11y.github.io/dominus-receptionist-live-demo/public/" target="_blank" rel="noopener" data-en="Try Aura's live demo" data-es="Probar la demo en vivo de Aura">Try Aura's live demo</a>
       </article>
       <article class="price reveal">
-        <span class="tier">PLAN A</span>
-        <h3 data-en="Premium" data-es="Premium">Premium</h3>
-        <p class="for" data-en="Full coverage: attention, bookings and your website." data-es="Cobertura total: atención, reservas y tu página web.">Full coverage: attention, bookings and your website.</p>
-        <div class="amount">$1,190<small> USD</small></div>
-        <p class="monthly">+ $90 <small data-en="/ month" data-es="/ mes">/ month</small></p>
+        <span class="tier" data-en="THE OTHER 7" data-es="LOS OTROS 7">THE OTHER 7</span>
+        <h3 data-en="Digital employees" data-es="Empleados digitales">Digital employees</h3>
+        <p class="for" data-en="Comercial, Soporte, Conocimiento, Entrega, Web, Marketing and Documentos." data-es="Comercial, Soporte, Conocimiento, Entrega, Web, Marketing y Documentos.">Comercial, Soporte, Conocimiento, Entrega, Web, Marketing and Documentos.</p>
+        <div class="amount" style="font-size:1.6rem" data-en="Quote" data-es="Cotización">Quote</div>
+        <p class="monthly" data-en="based on your business" data-es="según su negocio">based on your business</p>
         <ul>
-          <li data-en="Everything in Plan B" data-es="Todo lo del Plan B">Everything in Plan B</li>
-          <li data-en="AI assistant on your website included" data-es="Asistente IA en tu página web incluido">AI assistant on your website included</li>
-          <li data-en="Priority support and updates" data-es="Soporte y actualizaciones prioritarias">Priority support and updates</li>
+          <li data-en="Try each live demo above before deciding" data-es="Pruebe cada demo en vivo arriba antes de decidir">Try each live demo above before deciding</li>
+          <li data-en="Built with your real services, prices and documents" data-es="Construidos con sus servicios, precios y documentos reales">Built with your real services, prices and documents</li>
+          <li data-en="Exact price and timeline in your written proposal" data-es="Precio y tiempos exactos en su propuesta escrita">Exact price and timeline in your written proposal</li>
+        </ul>
+        <a class="btn btn-ghost" href="#empleados" data-en="See the 8 digital employees" data-es="Ver los 8 empleados digitales">See the 8 digital employees</a>
+      </article>
+      <article class="price reveal">
+        <span class="tier" data-en="WEBSITES" data-es="PÁGINAS WEB">WEBSITES</span>
+        <h3 data-en="New website, restoration &amp; legal pages" data-es="Web nueva, restauración y páginas legales">New website, restoration &amp; legal pages</h3>
+        <p class="for" data-en="For businesses with no website, or with one that's old, slow or incomplete." data-es="Para negocios sin página web, o con una vieja, lenta o incompleta.">For businesses with no website, or with one that's old, slow or incomplete.</p>
+        <div class="amount" style="font-size:1.6rem" data-en="Quote" data-es="Cotización">Quote</div>
+        <p class="monthly" data-en="based on your business" data-es="según su negocio">based on your business</p>
+        <ul>
+          <li data-en="Fast, modern, phone-first design" data-es="Diseño rápido, moderno y pensado para el celular">Fast, modern, phone-first design</li>
+          <li data-en="Services, prices, hours and map, clearly shown" data-es="Servicios, precios, horarios y mapa, bien claros">Services, prices, hours and map, clearly shown</li>
+          <li data-en="Privacy, terms, cookie notice and secure connection" data-es="Privacidad, términos, aviso de cookies y conexión segura">Privacy, terms, cookie notice and secure connection</li>
         </ul>
         <a class="btn btn-ghost" href="#contact" data-en="Start with the free analysis" data-es="Empezar con el análisis gratis">Start with the free analysis</a>
       </article>
     </div>
-
-    <div class="cleanup reveal">
-      <span class="amt">$890<small> USD · </small><small data-en="one-time" data-es="pago único">one-time</small></span>
-      <div>
-        <h3 data-en="Website cleanup &amp; restoration — one-time project" data-es="Limpieza y restauración de web — proyecto único">Website cleanup &amp; restoration — one-time project</h3>
-        <p data-en="Already have a website that's old, broken or unfinished? We audit it, clean it and bring it up to standard — one fixed price." data-es="¿Ya tienes una web vieja, rota o sin terminar? La auditamos, la limpiamos y la dejamos a punto — un solo precio fijo.">Already have a website that's old, broken or unfinished? We audit it, clean it and bring it up to standard — one fixed price.</p>
-      </div>
-      <a class="btn btn-gold btn-sm" href="#contact" data-en="Ask about my website" data-es="Preguntar por mi web">Ask about my website</a>
-    </div>
-    <p class="price-note" data-en="// final scope and price are confirmed in your written proposal — the price we quote is the price you pay" data-es="// el alcance y el precio finales se confirman en tu propuesta escrita — el precio que cotizamos es el que pagas">// final scope and price are confirmed in your written proposal — the price we quote is the price you pay</p>
+    <p class="price-note" data-en="// the price we quote in your written proposal is the price you pay — confirmed before you pay anything" data-es="// el precio que cotizamos en su propuesta escrita es el que paga — confirmado antes de pagar nada">// the price we quote in your written proposal is the price you pay — confirmed before you pay anything</p>
   </div>
 </section>
 
@@ -596,7 +752,7 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
     </div>
     <div class="sec-cta reveal">
       <p data-en="Still have a question?" data-es="¿Aún tienes una pregunta?">Still have a question?</p>
-      <button class="btn btn-ghost" type="button" id="ask-assistant" data-en="Ask the assistant →" data-es="Pregúntale al asistente →">Ask the assistant →</button>
+      <button class="btn btn-ghost" type="button" id="ask-chat" data-en="Ask in the chat →" data-es="Pregunta en el chat →">Ask in the chat →</button>
     </div>
   </div>
 </section>
@@ -642,8 +798,14 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
         </div>
         <div class="f-field"><label for="f-service" data-en="What do you need?" data-es="¿Qué necesitas?">What do you need?</label>
           <select id="f-service">
-            <option value="aura" data-en="Aura — AI receptionist" data-es="Aura — recepcionista con IA">Aura — AI receptionist</option>
-            <option value="webai" data-en="AI assistant for my website (premium)" data-es="Asistente IA para mi web (premium)">AI assistant for my website (premium)</option>
+            <option value="aura" data-en="Aura — digital receptionist" data-es="Aura — recepcionista digital">Aura — digital receptionist</option>
+            <option value="comercial" data-en="Comercial — digital employee" data-es="Comercial — empleado digital">Comercial — digital employee</option>
+            <option value="soporte" data-en="Soporte — digital employee" data-es="Soporte — empleado digital">Soporte — digital employee</option>
+            <option value="conocimiento" data-en="Conocimiento — digital employee" data-es="Conocimiento — empleado digital">Conocimiento — digital employee</option>
+            <option value="entrega" data-en="Entrega — digital employee" data-es="Entrega — empleado digital">Entrega — digital employee</option>
+            <option value="web" data-en="Web — digital receptionist on my website" data-es="Web — recepcionista digital en mi página">Web — digital receptionist on my website</option>
+            <option value="marketing" data-en="Marketing — digital employee" data-es="Marketing — empleado digital">Marketing — digital employee</option>
+            <option value="documentos" data-en="Documentos — digital employee" data-es="Documentos — empleado digital">Documentos — digital employee</option>
             <option value="newweb" data-en="A new website — I don't have one" data-es="Una web nueva — no tengo ninguna">A new website — I don't have one</option>
             <option value="restore" data-en="Restore / improve my current website" data-es="Restaurar / mejorar mi web actual">Restore / improve my current website</option>
             <option value="legal" data-en="Legal pages &amp; trust details" data-es="Páginas legales y confianza">Legal pages &amp; trust details</option>
@@ -683,21 +845,21 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
   </div>
 </footer>
 
-<!-- ================= CHAT WIDGET — live AI assistant ================= -->
+<!-- ================= CHAT WIDGET — live chat, no suggested questions ================= -->
 <div class="chatfab" id="chatfab">
-  <button type="button" id="chat-toggle" aria-label="Chat with the DOMINUS assistant" aria-expanded="false">
+  <button type="button" id="chat-toggle" aria-label="Chat with DOMINUS" aria-expanded="false">
     <span class="fab-mark" aria-hidden="true">A</span>
     <span class="chatfab-dot" aria-hidden="true"></span>
   </button>
-  <section class="chatpanel" id="chat-panel" aria-label="Chat with the DOMINUS assistant" hidden>
+  <section class="chatpanel" id="chat-panel" aria-label="Chat with DOMINUS" hidden>
     <header class="chatpanel-head">
       <span class="head-mark" aria-hidden="true">A</span>
-      <div><b data-en="DOMINUS assistant" data-es="Asistente DOMINUS">DOMINUS assistant</b><small id="chat-status" data-en="Online" data-es="En línea">Online</small></div>
+      <div><b data-en="DOMINUS" data-es="DOMINUS">DOMINUS</b><small id="chat-status" data-en="Online" data-es="En línea">Online</small></div>
       <button type="button" id="chat-close" aria-label="Close chat">×</button>
     </header>
     <div class="chatpanel-body" id="chat-log" aria-live="polite"></div>
     <form class="chat-input" id="chat-form">
-      <input type="text" id="chat-text" autocomplete="off" placeholder="Ask about prices, services…" aria-label="Message" />
+      <input type="text" id="chat-text" autocomplete="off" placeholder="Type your message…" aria-label="Message" />
       <button type="submit" aria-label="Send">➤</button>
     </form>
   </section>
@@ -804,8 +966,8 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
 
   /* ---------- contact form -> mailto ---------- */
   var svcNames = {
-    en:{aura:"Aura — AI receptionist",webai:"AI assistant for my website (premium)",newweb:"A new website — I don't have one",restore:"Restore / improve my current website",legal:"Legal pages & trust details",notsure:"Not sure yet — analyze my business"},
-    es:{aura:"Aura — recepcionista con IA",webai:"Asistente IA para mi web (premium)",newweb:"Una web nueva — no tengo ninguna",restore:"Restaurar / mejorar mi web actual",legal:"Páginas legales y confianza",notsure:"Aún no sé — analicen mi negocio"}
+    en:{aura:"Aura — digital receptionist",comercial:"Comercial — digital employee",soporte:"Soporte — digital employee",conocimiento:"Conocimiento — digital employee",entrega:"Entrega — digital employee",web:"Web — digital receptionist on my website",marketing:"Marketing — digital employee",documentos:"Documentos — digital employee",newweb:"A new website — I don't have one",restore:"Restore / improve my current website",legal:"Legal pages & trust details",notsure:"Not sure yet — analyze my business"},
+    es:{aura:"Aura — recepcionista digital",comercial:"Comercial — empleado digital",soporte:"Soporte — empleado digital",conocimiento:"Conocimiento — empleado digital",entrega:"Entrega — empleado digital",web:"Web — recepcionista digital en mi página",marketing:"Marketing — empleado digital",documentos:"Documentos — empleado digital",newweb:"Una web nueva — no tengo ninguna",restore:"Restaurar / mejorar mi web actual",legal:"Páginas legales y confianza",notsure:"Aún no sé — analicen mi negocio"}
   };
   document.getElementById("contact-form").addEventListener("submit", function(ev){
     ev.preventDefault();
@@ -1056,7 +1218,7 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
         if (phone){ phone.style.setProperty("--rx2", "0deg"); phone.style.setProperty("--ry2", "0deg"); }
       });
     }
-    document.querySelectorAll(".svc,.price,.ex,.step").forEach(function(card){
+    document.querySelectorAll(".svc,.emp,.price,.ex,.step").forEach(function(card){
       card.addEventListener("pointermove", function(ev){
         var r = card.getBoundingClientRect();
         var px = (ev.clientX - r.left) / r.width - .5, py = (ev.clientY - r.top) / r.height - .5;
@@ -1066,11 +1228,10 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
     });
   }
 
-  /* ---------- Chat widget (live Gemini via backend, quick answers offline) ---------- */
-  /* Set CHAT_API_URL to the deployed backend when it is live, e.g.
-     "https://dominus-web-assistant.onrender.com/api/chat".
-     While empty (or if the backend does not answer), the widget replies
-     with built-in quick answers taken from this page's own facts. */
+  /* ---------- Chat widget (live backend, quick answers offline) ---------- */
+  /* No suggested questions are shown: the visitor writes freely.
+     If the backend does not answer, the widget replies with built-in
+     quick answers taken from this page's own facts. */
   var CHAT_API_URL = "https://dominus-web-assistant.onrender.com/api/chat";
   if (window.DOMINUS_CHAT_API) CHAT_API_URL = window.DOMINUS_CHAT_API;
   var chatSessionId = "web-" + Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
@@ -1084,14 +1245,14 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
     en: {
       live: "Online",
       quick: "Online",
-      hello: "Hi! I'm the DOMINUS assistant. Ask me about our services, prices, or the free analysis — in English or Spanish.",
-      placeholder: "Ask about prices, services…"
+      hello: "Hi! You're writing to DOMINUS. Tell me about your business and I'll point you to the right digital employee — in English or Spanish.",
+      placeholder: "Type your message…"
     },
     es: {
       live: "En línea",
       quick: "En línea",
-      hello: "¡Hola! Soy el asistente de DOMINUS. Pregúntame por nuestros servicios, precios o el análisis gratis — en inglés o español.",
-      placeholder: "Pregunta por precios, servicios…"
+      hello: "¡Hola! Estás escribiendo a DOMINUS. Cuéntame de tu negocio y te digo qué empleado digital te conviene — en inglés o español.",
+      placeholder: "Escribe tu mensaje…"
     }
   };
 
@@ -1101,38 +1262,65 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
     var s = " " + q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "") + " ";
     var es = lang === "es";
     if (/\b(hola|buenas|hey|hello|hi|que tal)\b/.test(s))
-      return es ? "¡Hola! Soy el asistente de DOMINUS. Pregúntame por nuestros servicios, precios o el análisis gratis." : "Hi! I'm the DOMINUS assistant. Ask me about our services, prices, or the free analysis.";
+      return es ? "¡Hola! Estás escribiendo a DOMINUS. Cuéntame de tu negocio y te digo qué empleado digital te conviene." : "Hi! You're writing to DOMINUS. Tell me about your business and I'll point you to the right digital employee.";
     if (/(precio|price|cuesta|cost|plan|cuanto|vale)/.test(s))
-      return es ? "Nuestros precios: Plan C USD 990 + 65/mes, Plan B USD 1.090 + 75/mes, Plan A USD 1.190 + 90/mes. La limpieza y restauración de web es USD 890 pago único. El alcance exacto se confirma en tu propuesta escrita, después del análisis gratis." : "Our prices: Plan C $990 + $65/month, Plan B $1,090 + $75/month, Plan A $1,190 + $90/month. Website cleanup & restoration is $890 one-time. The exact scope is confirmed in your written proposal, after the free analysis.";
-    if (/(servicio|service|ofrecen|offer|que hacen|what do you do)/.test(s))
-      return es ? "Tenemos 5 servicios: (1) Aura, recepcionista digital con IA; (2) asistente IA en tu página web (premium); (3) páginas web nuevas; (4) restauración y mejora de webs viejas; (5) páginas legales y confianza (privacidad, términos, cookies, SSL)." : "We have 5 services: (1) Aura, AI digital receptionist; (2) AI assistant on your website (premium); (3) new websites; (4) restoration and improvement of old websites; (5) legal pages and trust details (privacy, terms, cookies, SSL).";
+      return es ? "Aura, nuestra recepcionista digital, cuesta US$990 de implementación + US$89/mes los primeros 6 meses y US$99/mes desde el mes 7 (precio Miami). Los demás empleados digitales se cotizan según su negocio: la cifra exacta va en su propuesta escrita, después del análisis gratis. ¿Está en Colombia o México? Le confirmamos el precio de su país por escrito." : "Aura, our digital receptionist, is $990 setup + $89/month for the first 6 months, then $99/month from month 7 (Miami price). The other digital employees are quoted based on your business: the exact figure goes in your written proposal, after the free analysis. In Colombia or Mexico? We confirm your country's price in writing.";
+    if (/(empleado|employee|catalogo|catalog|servicio|service|ofrecen|offer|que hacen|what do you do)/.test(s))
+      return es ? "Tenemos 8 empleados digitales, cada uno con demo en vivo en esta página: Aura (recepcionista digital), Comercial, Soporte, Conocimiento, Entrega, Web (recepcionista en su página), Marketing y Documentos. Todos entrenados con los servicios y precios de su negocio. Pruébelos en la sección de empleados digitales." : "We have 8 digital employees, each with a live demo on this page: Aura (digital receptionist), Comercial, Soporte, Conocimiento, Entrega, Web (receptionist on your website), Marketing and Documentos. All trained on your business's services and prices. Try them in the digital employees section.";
     if (/(aura)/.test(s))
-      return es ? "Aura es nuestra recepcionista digital con IA: responde al instante 24/7, agenda citas y reservas, hace seguimiento y recuerda la cita un día antes cuando aplica. Se adapta a tus servicios, precios y estilo, y responde en inglés y español." : "Aura is our AI digital receptionist: it answers instantly 24/7, books appointments and reservations, follows up, and reminds customers the day before when it applies. It adapts to your services, prices and tone, and answers in English and Spanish.";
+      return es ? "Aura es nuestra recepcionista digital: responde al instante 24/7 en el canal de atención de su negocio, agenda citas y reservas, hace seguimiento y recuerda la cita un día antes cuando aplica. Se entrena con sus servicios, precios y estilo, y responde en inglés y español. Su demo en vivo está en esta página." : "Aura is our digital receptionist: she answers instantly 24/7 on your business's own channel, books appointments and reservations, follows up, and reminds customers the day before when it applies. She's trained on your services, prices and tone, and answers in English and Spanish. Her live demo is on this page.";
+    if (/(comercial|ventas|sales|clientes nuevos|prospect)/.test(s))
+      return es ? "Comercial es el empleado digital que consigue clientes: descubre prospectos, diagnostica qué están perdiendo, contacta y hace seguimiento hasta que responden. Su demo en vivo está en la sección de empleados digitales; el precio se cotiza según su negocio." : "Comercial is the digital employee who finds customers: it discovers prospects, diagnoses what they're losing, reaches out and follows up until they answer. Its live demo is in the digital employees section; pricing is quoted based on your business.";
+    if (/(soporte|support|devolucion|garantia|pedido)/.test(s))
+      return es ? "Soporte es el empleado digital que atiende después de la venta: estado de pedidos, devoluciones, garantías y horarios. Resuelve lo que puede y pasa el resto a una persona con la conversación completa. Su demo en vivo está en esta página." : "Soporte is the digital employee who helps after the sale: order status, returns, warranties and hours. It resolves what it can and hands the rest to a person with the full conversation. Its live demo is on this page.";
+    if (/(conocimiento|knowledge|fuente|source)/.test(s))
+      return es ? "Conocimiento es el empleado digital que responde desde los documentos de su negocio, citando la fuente exacta de cada respuesta. Cuando algo no está en su base, lo dice en vez de inventar. Su demo en vivo está en esta página." : "Conocimiento is the digital employee who answers from your business's own documents, citing the exact source of every answer. When something isn't in its base, it says so instead of inventing. Its live demo is on this page.";
+    if (/(entrega|delivery|onboarding)/.test(s))
+      return es ? "Entrega es el empleado digital que pone en marcha a cada cliente que compra: puesta en marcha, listas de verificación, control de calidad y cierre, para que lo vendido llegue bien y a tiempo. Su demo en vivo está en esta página." : "Entrega is the digital employee who puts every new customer up and running: onboarding, checklists, quality control and follow-through, so what was sold arrives well and on time. Its live demo is on this page.";
+    if (/(marketing|contenido|content|redes|social)/.test(s))
+      return es ? "Marketing es el empleado digital que mide qué contenido funciona de verdad y recomienda qué publicar después, con evidencia. Nunca promete viralidad ni ventas. Su demo en vivo está en esta página." : "Marketing is the digital employee who measures what content actually works and recommends what to publish next, with evidence. It never promises virality or sales. Its live demo is on this page.";
+    if (/(documento|document|contrato|contract|arriendo|lease)/.test(s))
+      return es ? "Documentos es el empleado digital que mantiene en orden los contratos y papeles de su negocio, resume y responde en segundos citando el documento y la página exacta. Nada sale sin revisión humana. Su demo en vivo está en esta página." : "Documentos is the digital employee who keeps your business's contracts and paperwork in order, summarizes, and answers in seconds citing the exact document and page. Nothing leaves without human review. Its live demo is on this page.";
     if (/(nueva|no tengo|sin web|sin pagina|new website|don.t have)/.test(s))
-      return es ? "Si tu negocio no tiene página web, la construimos: rápida, moderna y pensada para el celular, con tus servicios, precios y ubicación. Pídela con el análisis gratis." : "If your business has no website, we build one for you: fast, modern and phone-first, with your services, prices and location. Ask for it with the free analysis.";
+      return es ? "Si su negocio no tiene página web, la construimos: rápida, moderna y pensada para el celular, con sus servicios, precios y ubicación. Se cotiza según su negocio; pídala con el análisis gratis." : "If your business has no website, we build one for you: fast, modern and phone-first, with your services, prices and location. It's quoted based on your business; ask for it with the free analysis.";
     if (/(restaur|vieja|old|roto|broken|mejorar|arreglar|restore)/.test(s))
-      return es ? "Restauramos webs viejas o rotas: auditamos lo que es visible públicamente, limpiamos, modernizamos el diseño y arreglamos lo que falla. La limpieza y restauración es USD 890 pago único." : "We restore old or broken websites: we audit what's publicly visible, clean it up, modernize the design and fix what's broken. Cleanup & restoration is $890 one-time.";
+      return es ? "Restauramos webs viejas o rotas: auditamos lo que es visible públicamente, limpiamos, modernizamos el diseño y arreglamos lo que falla. Se cotiza según su negocio, con la cifra exacta en la propuesta escrita." : "We restore old or broken websites: we audit what's publicly visible, clean it up, modernize the design and fix what's broken. It's quoted based on your business, with the exact figure in the written proposal.";
     if (/(legal|privacidad|privacy|terminos|terms|cookie|ssl)/.test(s))
-      return es ? "Añadimos las páginas legales que le faltan a tu web: política de privacidad, términos, aviso de cookies y conexión segura (SSL), para que tu negocio se vea completo y confiable." : "We add the legal pages your website is missing: privacy policy, terms, cookie notice and a secure connection (SSL), so your business looks complete and trustworthy.";
-    if (/(asistente|assistant)/.test(s))
-      return es ? "El asistente IA en tu página web es un servicio premium, separado de Aura: vive en tu propia web, atiende a los visitantes ahí mismo y los guía a reservar o comprar." : "The AI assistant on your website is a premium service, separate from Aura: it lives on your own website, helps visitors right there, and guides them to book or buy.";
+      return es ? "Añadimos las páginas legales que le faltan a su web: política de privacidad, términos, aviso de cookies y conexión segura (SSL), para que su negocio se vea completo y confiable." : "We add the legal pages your website is missing: privacy policy, terms, cookie notice and a secure connection (SSL), so your business looks complete and trustworthy.";
+    if (/(\bweb\b|pagina|website|visitante|visitor)/.test(s))
+      return es ? "Web es la recepcionista digital en su propia página: atiende al visitante ahí mismo con sus servicios, precios y horarios, y lo guía a reservar o comprar. Es distinta de Aura, que trabaja en su canal de mensajería. Su demo en vivo está en esta página." : "Web is the digital receptionist on your own page: she helps visitors right there with your services, prices and hours, and guides them to book or buy. She's different from Aura, who works on your messaging channel. Her live demo is on this page.";
     if (/(contacto|contact|telefono|phone|correo|email|direccion|address|donde)/.test(s))
-      return es ? "Puedes escribirnos a dominusaurelio24@gmail.com o llamarnos al +57 311 348 9707. Dirección postal: Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040." : "You can write to dominusaurelio24@gmail.com or call +57 311 348 9707. Postal address: Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040.";
+      return es ? "Puede escribirnos a dominusaurelio24@gmail.com o llamarnos al +57 311 348 9707. Dirección postal: Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040." : "You can write to dominusaurelio24@gmail.com or call +57 311 348 9707. Postal address: Carrera 11 #12-133, San Pablo, Bolívar, Colombia, CP 135040.";
     if (/(humano|human|persona|agent|representative)/.test(s))
-      return es ? "Claro, te paso con el equipo: escríbenos a dominusaurelio24@gmail.com o llama al +57 311 348 9707. Te respondemos en días hábiles." : "Of course — here's the team: write to dominusaurelio24@gmail.com or call +57 311 348 9707. We reply on business days.";
+      return es ? "Claro, le paso con el equipo: escríbanos a dominusaurelio24@gmail.com o llame al +57 311 348 9707. Respondemos en días hábiles." : "Of course — here's the team: write to dominusaurelio24@gmail.com or call +57 311 348 9707. We reply on business days.";
     if (/(analisis|analysis|demo|empezar|start|gratis|free)/.test(s))
-      return es ? "El análisis gratis es el primer paso: revisamos tu presencia pública y te enviamos una propuesta breve por escrito con lo que encontramos y el precio exacto. Solo si te interesa construimos una demo. Déjanos tus datos en el formulario de contacto de esta página." : "The free analysis is the first step: we review your public presence and send you a short written proposal with what we found and the exact price. Only if you're interested do we build a demo. Leave your details in the contact form on this page.";
+      return es ? "El análisis gratis es el primer paso: revisamos su presencia pública y le enviamos una propuesta breve por escrito con lo que encontramos y el precio exacto. Las demos en vivo de los 8 empleados digitales ya están en esta página para probarlas. Déjenos sus datos en el formulario de contacto." : "The free analysis is the first step: we review your public presence and send you a short written proposal with what we found and the exact price. The live demos of all 8 digital employees are already on this page to try. Leave your details in the contact form.";
     if (/(gracias|thanks|thank)/.test(s))
-      return es ? "¡De nada! Si quieres empezar, pide el análisis gratis en el formulario de esta página." : "You're welcome! If you'd like to start, request the free analysis in the form on this page.";
+      return es ? "¡De nada! Si quiere empezar, pida el análisis gratis en el formulario de esta página." : "You're welcome! If you'd like to start, request the free analysis in the form on this page.";
     if (/(horario|hours|horas|abierto|open)/.test(s))
       return es ? "Aura responde 24/7. Nuestro equipo responde en días hábiles." : "Aura answers 24/7. Our team replies on business days.";
-    return es ? "Puedo ayudarte con los servicios de DOMINUS, los precios, el análisis gratis o el contacto. Prueba preguntando por precios o servicios." : "I can help with DOMINUS services, prices, the free analysis, or contact details. Try asking about prices or services.";
+    return es ? "Puedo contarle de los 8 empleados digitales y sus demos en vivo, del precio de Aura, del análisis gratis o del contacto. Cuénteme de su negocio y le digo qué empleado digital le conviene." : "I can tell you about the 8 digital employees and their live demos, Aura's price, the free analysis, or contact details. Tell me about your business and I'll point you to the right digital employee.";
   }
 
+  /* Render the small markdown the live chat replies use (**bold**,
+     *italic*, `code`, # headings, - lists) instead of showing the
+     asterisks literally. Everything is escaped first, so no markup
+     from a reply — or from the visitor — can leak in. */
+  function chatRender(text){
+    var html = String(text)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    html = html.replace(/^#{1,6}\s+/gm, "");
+    html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/\*([^*\n]+)\*/g, "<em>$1</em>");
+    html = html.replace(/`([^`\n]+)`/g, "<code>$1</code>");
+    html = html.replace(/^\s*[-•]\s+/gm, "• ");
+    return html;
+  }
   function chatPush(text, cls){
     var d = document.createElement("div");
     d.className = "msg " + cls + " show";
-    d.textContent = text;
+    if (cls === "out") d.textContent = text; else d.innerHTML = chatRender(text);
     chatLog.appendChild(d);
     chatLog.scrollTop = chatLog.scrollHeight;
     return d;
@@ -1183,7 +1371,7 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
   }
   function updateWidgetLang(){
     chatInput.placeholder = CHAT_STR[LANG].placeholder;
-    if (chatGreetEl) chatGreetEl.textContent = CHAT_STR[LANG].hello;
+    if (chatGreetEl) chatGreetEl.innerHTML = chatRender(CHAT_STR[LANG].hello);
     chatStatus.textContent = chatLive ? CHAT_STR[LANG].live : CHAT_STR[LANG].quick;
     chatStatus.classList.toggle("quick", !chatLive);
   }
@@ -1217,7 +1405,7 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
   if (window.visualViewport) window.visualViewport.addEventListener("resize", fitPanelToViewport);
   chatInput.addEventListener("focus", function(){ setTimeout(fitPanelToViewport, 150); });
 
-  /* "More info" on each service + "Ask the assistant" in the FAQ open the chat
+  /* "More info" on each service + "Ask in the chat" in the FAQ open the chat
      with a question about that service — one tap, no scrolling, no form. */
   document.querySelectorAll(".svc .more").forEach(function(btn){
     btn.addEventListener("click", function(){
@@ -1226,8 +1414,15 @@ footer .fine{border-top:1px solid var(--border-soft);margin-top:34px;padding-top
       setTimeout(function(){ chatSend(q); }, 300);
     });
   });
-  var askAssistant = document.getElementById("ask-assistant");
-  if (askAssistant) askAssistant.addEventListener("click", function(){ chatSetOpen(true); });
+  var askChat = document.getElementById("ask-chat");
+  if (askChat) askChat.addEventListener("click", function(){ chatSetOpen(true); });
+  /* "I want this for my business" preselects that digital employee in the form. */
+  document.querySelectorAll("[data-service]").forEach(function(link){
+    link.addEventListener("click", function(){
+      var sel = document.getElementById("f-service");
+      if (sel) sel.value = link.getAttribute("data-service");
+    });
+  });
   updateWidgetLang();
 
   buildMarquee();
